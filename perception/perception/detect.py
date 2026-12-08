@@ -108,8 +108,12 @@ class Detect(Node):
         msgs_cb_group = ReentrantCallbackGroup()
         self.scan_sub = self.create_subscription(
             LaserScan, '/scan', self.laserCb, 10, callback_group=msgs_cb_group)
+        # pathCb gets its own mutually exclusive group: with the shared reentrant group, two pathCb calls
+        # could overlap under the MultiThreadedExecutor and one would publish the boundaries marker before
+        # the other had created it (AttributeError on startup).
+        path_cb_group = MutuallyExclusiveCallbackGroup()
         self.glob_wpts_sub = self.create_subscription(
-            WpntArray, '/global_waypoints', self.pathCb, 10, callback_group=msgs_cb_group)
+            WpntArray, '/global_waypoints', self.pathCb, 10, callback_group=path_cb_group)
         self.car_state_sub = self.create_subscription(
             Odometry, '/car_state/frenet/odom', self.carStateCb, 10, callback_group=msgs_cb_group)
 
@@ -174,6 +178,8 @@ class Detect(Node):
         self.d_right_array = None
         self.d_left_array = None
         self.track_length = None
+        # safety net: pathCb publishes this marker on every call, so it must exist before the first one
+        self.detection_boundaries_marker = Marker()
 
         # ego car s position
         self.car_s = 0
