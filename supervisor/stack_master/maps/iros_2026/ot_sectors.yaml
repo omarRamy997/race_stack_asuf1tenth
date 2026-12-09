@@ -1,10 +1,42 @@
 ot_interpolator:
   ros__parameters:
-    n_sectors: 1
+    n_sectors: 9
     yeet_factor: 1.25
     spline_len: 30
     ot_sector_begin: 0.5
     Overtaking_sector0:
       start: 0
+      end: 27
+      ot_flag: false
+    Overtaking_sector1:
+      start: 28
+      end: 49
+      ot_flag: false
+    Overtaking_sector2:
+      start: 50
+      end: 78
+      ot_flag: false
+    Overtaking_sector3:
+      start: 79
+      end: 103
+      ot_flag: false
+    Overtaking_sector4:
+      start: 104
+      end: 135
+      ot_flag: false
+    Overtaking_sector5:
+      start: 136
+      end: 149
+      ot_flag: false
+    Overtaking_sector6:
+      start: 150
+      end: 217
+      ot_flag: true
+    Overtaking_sector7:
+      start: 218
+      end: 257
+      ot_flag: false
+    Overtaking_sector8:
+      start: 258
       end: 283
       ot_flag: false
