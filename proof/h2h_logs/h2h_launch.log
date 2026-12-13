@@ -1,0 +1,1124 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-08-14-51-22-325618-HOST-2705
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller-1]: process started with pid [2714]
+[INFO] [state_machine-2]: process started with pid [2715]
+[INFO] [spline_planner-3]: process started with pid [2716]
+[INFO] [detect-4]: process started with pid [2717]
+[INFO] [tracking-5]: process started with pid [2718]
+[state_machine-2] [INFO] [1796741484.152826801] [state_machine]: Waiting for global waypoints message
+[spline_planner-3] [INFO] [1796741484.529093990] [spline_planner]: Carstate Node waiting for Odometry messages...
+[detect-4] [INFO] [1796741484.684421525] [detect]: Measuring: False
+[detect-4] [INFO] [1796741484.685362360] [detect]: From Bag: False
+[controller-1] [INFO] [1796741485.571721986] [controller]: service not available, waiting again...
+[state_machine-2] [INFO] [1796741486.101566933] [state_machine]: Waiting for global waypoints message
+[controller-1] [INFO] [1796741486.102025641] [controller]: Using NUC2_hangar_pacejka
+[controller-1] [INFO] [1796741486.186950096] [controller]: Initializing PP controller
+[controller-1] [INFO] [1796741486.259324438] [controller]: Controller Manager waiting for messages...
+[state_machine-2] [INFO] [1796741486.269955114] [state_machine]: Waiting for scaled global waypoints message
+[spline_planner-3] [INFO] [1796741486.272338585] [spline_planner]: Received Global Waypoints message.
+[spline_planner-3] [INFO] [1796741486.286459130] [spline_planner]: Received Scaled Global Waypoints message.
+[state_machine-2] [INFO] [1796741486.294319217] [state_machine]: Waiting for car state frenet message
+[detect-4] [INFO] [1796741486.554600880] [detect]: [Opponent Detection]: initialized FrenetConverter object
+[detect-4] [INFO] [1796741486.579763401] [detect]: [Opponent Detection]: received global path
+[controller-1] [INFO] [1796741486.596419175] [controller]: Received track length
+[detect-4] Traceback (most recent call last):
+[detect-4]   File "~/ws/install/perception/lib/perception/detect", line 33, in <module>
+[detect-4]     sys.exit(load_entry_point('perception', 'console_scripts', 'detect')())
+[detect-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detect-4]   File "~/ws/build/perception/perception/detect.py", line 694, in main
+[detect-4]     executor.spin()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 367, in spin
+[detect-4]     self._spin_once_impl()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 1017, in _spin_once_impl
+[detect-4]     future.result()  # raise any exceptions
+[detect-4]     ^^^^^^^^^^^^^^^
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 109, in result
+[detect-4]     raise self.exception()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[detect-4]     result = coro.send(None)
+[detect-4]              ^^^^^^^^^^^^^^^
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 600, in handler
+[detect-4]     await call_coroutine()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 488, in _execute
+[detect-4]     await await_or_execute(sub.callback, *msg_tuple)
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 116, in await_or_execute
+[detect-4]     return callback(*args)
+[detect-4]            ^^^^^^^^^^^^^^^
+[detect-4]   File "~/ws/build/perception/perception/detect.py", line 268, in pathCb
+[detect-4]     self.boundaries_pub.publish(self.detection_boundaries_marker)
+[detect-4]                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detect-4] AttributeError: 'Detect' object has no attribute 'detection_boundaries_marker'
+[spline_planner-3] [INFO] [1796741487.061285204] [spline_planner]: Received State message.
+[spline_planner-3] [INFO] [1796741487.062197735] [spline_planner]: All required messages received. Continuing...
+[state_machine-2] [INFO] [1796741487.064497760] [state_machine]: Waiting for car state pose message
+[controller-1] [INFO] [1796741487.072460635] [controller]: Received car state messages
+[state_machine-2] [INFO] [1796741487.206511617] [state_machine]: Got 1 sectors
+[state_machine-2] [INFO] [1796741487.207433249] [state_machine]: Getting OT params: ['Overtaking_sector0.start', 'Overtaking_sector0.end', 'Overtaking_sector0.ot_flag']
+[state_machine-2] [INFO] [1796741487.209902408] [state_machine]: OT sectors obtained: [{'start': 0, 'end': 283, 'ot_flag': False}]
+[controller-1] [INFO] [1796741487.227224230] [controller]: Received waypoint array
+[controller-1] [INFO] [1796741487.227967544] [controller]: All required messages received. Continuing...
+[controller-1] [INFO] [1796741487.282050151] [controller]: Controller ready
+[controller-1] [INFO] [1796741487.287901577] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.291346371] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.293490734] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.295754399] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.298040786] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.301338725] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.303918975] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.306186121] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.311863252] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.313822649] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.316500864] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.318546444] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.320898396] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.323001220] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.325516804] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.327903610] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.330330329] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.333536382] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.335316018] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.336972229] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.339058917] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.341830974] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.344766491] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.347392248] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.351168238] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.353747056] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.355759289] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.359895412] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.363282933] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.366917965] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.369086694] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.371264589] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.373964535] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.377322476] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.380830573] [controller]: Updated parameters
+[controller-1] [INFO] [1796741487.384975285] [controller]: Updated parameters
+[spline_planner-3] [INFO] [1796741601.161558132] [spline_planner]: Can't switch sides, because we are not on the raceline
+[tracking-5] Traceback (most recent call last):
+[tracking-5]   File "~/ws/install/perception/lib/perception/tracking", line 33, in <module>
+[tracking-5]     sys.exit(load_entry_point('perception', 'console_scripts', 'tracking')())
+[tracking-5]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "~/ws/build/perception/perception/tracking.py", line 1114, in main
+[tracking-5]     rclpy.spin(tracker)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[tracking-5]     executor.spin_once()
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[tracking-5]     self._spin_once_impl(timeout_sec)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[tracking-5]     handler, entity, node = self.wait_for_ready_callbacks(
+[tracking-5]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[tracking-5]     return next(self._cb_iter)
+[tracking-5]            ^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 695, in _wait_for_ready_callbacks
+[tracking-5]     waitables.extend(filter(self.can_execute, node.waitables))
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 629, in can_execute
+[tracking-5]     return not entity._executor_event and entity.callback_group.can_execute(entity)
+[tracking-5]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/callback_groups.py", line 101, in can_execute
+[tracking-5]     def can_execute(self, entity):
+[tracking-5] 
+[tracking-5] KeyboardInterrupt
+[ERROR] [tracking-5]: process has died [pid 2718, exit code -2, cmd '~/ws/install/perception/lib/perception/tracking --ros-args --log-level warn --ros-args -r __node:=tracking --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].
+[spline_planner-3] [INFO] [1796741614.167305367] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.217326957] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.267176437] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.317299594] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.367155054] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.417591067] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.467229892] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.517331484] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.567210271] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.617622093] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.667199649] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.717649762] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.767511099] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.817343185] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.867280897] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.918322122] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741614.967336273] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.017727514] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.067517656] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.117444485] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.167138215] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.217368771] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.267423139] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.317632369] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.367337375] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.417799314] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.467863849] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.517369743] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.567335366] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.617187216] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.667915246] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.717533820] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.767149915] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.817609108] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.867642353] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.917218019] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741615.968512420] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.017223930] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.067091751] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.117553085] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.167138798] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.217373597] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.267469339] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.317921268] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.367415261] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.417691856] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.467298656] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.517472023] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.567433264] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.617189471] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.667442326] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.717433820] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.767270488] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.817347284] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.867344509] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.917360479] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741616.967219786] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.017393244] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.067137411] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.117809445] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.167288568] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.217454358] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.267163441] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.317316419] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.367249420] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.417397750] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.467346813] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.517243491] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.568434656] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.617369135] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.667499750] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.717517492] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.767282166] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.817521511] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.867607050] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.917487003] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741617.967362401] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.017630731] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.067100441] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.117731376] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.167542605] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.217205364] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.267284566] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.317328336] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.367534710] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.417693372] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.467129817] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.517405577] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.567416219] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.617123190] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.667863462] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.717619100] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.767654917] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.817528221] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.867309454] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.917326314] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741618.967237439] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.017348941] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.067266815] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.117519936] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.167309426] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.217454065] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.267443290] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.317480530] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.367359666] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.417096816] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.467730158] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.517260455] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.567735518] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.617355397] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.667665440] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.717555175] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.767559030] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.817553362] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.867387248] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.917516926] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741619.967257226] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.017547542] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.067670268] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.117513457] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.167378440] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.217594256] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.267432899] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.317269760] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.367405711] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.417138076] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.467357491] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.517139230] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.567479177] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.617138703] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.667424281] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.717378276] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.767761710] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.817372000] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.867373761] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.917666879] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741620.967677495] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.017119138] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.067344917] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.117421998] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.167334279] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.217644259] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.267686329] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.317479117] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.367796627] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.417472179] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.467172391] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.517886938] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.567312277] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.617613819] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.667104634] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.717169398] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.767275757] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.817521026] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.867541091] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.917474129] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741621.967190972] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.017415409] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.067348109] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.117400695] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.167392474] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.217448018] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.267182459] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.317130264] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.367289781] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.417830868] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.467757025] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.517332932] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.567565297] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.617225998] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.667199923] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.717367871] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.769014775] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.818095908] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.867469745] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.917336905] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741622.967424868] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.017354131] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.067542284] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.117499442] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.167382288] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.217524750] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.267438694] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.317225190] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.368345793] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.417461713] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.468055619] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.517405917] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.567168204] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.617490857] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.668099852] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.717950435] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.767272813] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.817842601] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.867374955] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.917671958] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741623.967401402] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.017335055] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.067761783] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.117714814] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.167276346] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.217749535] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.267617880] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.317883023] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.367394942] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.417766354] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.467409974] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.517408521] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.567353608] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.617479327] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.667673330] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.717416505] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.767976512] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.817455837] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.867552287] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.917181524] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741624.967315067] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.017420922] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.067836803] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.117111204] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.167571196] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.218343555] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.267600096] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.317894370] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.367425696] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.417402771] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.467378034] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.517330057] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.567474234] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.617616625] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.667402239] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.717426787] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.767443243] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.817199763] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.868504873] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.917417780] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741625.967151789] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.017611460] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.068086071] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.117456227] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.167510577] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.217583919] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.268259508] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.317362424] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.367646550] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.417551006] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.467218551] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.517577407] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.568389417] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.617555170] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.668160167] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.718470836] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.767511247] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.817593204] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.867171836] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.917470456] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741626.967686867] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.018365880] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.067375974] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.117358596] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.167573098] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.217522970] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.267343970] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.317654115] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.367345721] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.418260748] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.467258136] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.517473853] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.567304414] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.617396970] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.667786897] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.717308386] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.767440102] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.817673138] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.867545448] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.917705564] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741627.967455884] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.017513320] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.067861073] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.117400958] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.167222639] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.217741593] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.267829556] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.317118486] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.367554056] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.417591408] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.467565627] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.517595088] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.567262549] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.617870533] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.668204015] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.718154668] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.767936810] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.817903608] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.867447672] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.917876650] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741628.967208322] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.017777220] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.067401359] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.118299580] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.168170542] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.217472906] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.267533098] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.317863727] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.367564351] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.417807735] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.467406495] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.517528218] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.567682292] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.617563829] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.667666035] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.717368472] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.767627205] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.817859968] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.869996208] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.917726418] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741629.967657650] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.017769654] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.067531344] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.117717308] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.167926507] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.217542961] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.268120087] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.317682980] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.368052280] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.417808291] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.468283722] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.518035987] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.567653984] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.617603531] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.667382153] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.717610097] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.767636518] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.818178358] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.867760845] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.917832104] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741630.967981059] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.017391913] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.068128610] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.117660242] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.167647191] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.217465946] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.267226500] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.317284080] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.367306988] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.417595898] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.467462624] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.517753514] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.568286118] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.617830976] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.667437283] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.717676795] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.767712356] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.817837706] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.867754211] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.917505102] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741631.967394401] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.017741698] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.067791910] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.117913106] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.168204987] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.217784720] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.268073368] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.318395267] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.368652086] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.417627096] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.468729629] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.517423636] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.567311660] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.617694719] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.667227267] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.717652440] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.767333403] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.817643888] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.867712251] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.918498608] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741632.967640788] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741633.017828171] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741633.067651396] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741633.117345401] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741633.167784901] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741633.217680478] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741633.267293783] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741633.317390580] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741633.369547436] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741635.728034597] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741635.767379424] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741635.817386032] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741635.867261023] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741635.917957953] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741635.968998644] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.017820605] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.067628283] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.117188973] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.168058410] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.217692616] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.267348219] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.317942428] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.367694116] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.417648818] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.467520331] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.517764182] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.567603958] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.618010386] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.667482917] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.718002556] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.767641263] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.817245495] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.868054223] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.917603037] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741636.967993130] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.017424623] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.068099865] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.118188233] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.168265887] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.217543933] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.267733296] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.317554814] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.368198598] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.419412792] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.467496195] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.518120497] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.569789341] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.618240872] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.667361892] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.718336313] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.767612746] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.818467271] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.867877619] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.919120803] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741637.968007535] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.018211289] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.068966569] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.118568630] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.167857499] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.217586468] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.268082267] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.317984626] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.367325296] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.417787262] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.467634544] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.518141166] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.568308523] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.618278948] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.667749906] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.717503538] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.767837490] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.818452995] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.867430368] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.917816883] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741638.968328104] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.017965027] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.067568247] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.117910638] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.168789295] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.218244419] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.268051265] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.317837787] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.367262987] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.417973424] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.467495362] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.517668430] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.568961552] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.618047337] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796741639.667316083] [spline_planner]: Can't switch sides, because we are not on the raceline
+[state_machine-2] [INFO] [1796741715.504920141] [state_machine]: OT flag changed: Overtaking_sector0.ot_flag True
+[state_machine-2] [INFO] [1796741720.995135815] [state_machine]: O_FREE False, obs dist to ot lane: 0.19998584710162493 m
+[state_machine-2] [INFO] [1796741721.020381837] [state_machine]: O_FREE False, obs dist to ot lane: 0.19998584710162493 m
+[state_machine-2] [INFO] [1796741721.045070386] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.070089552] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.095661949] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.120071944] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.145044143] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.170129793] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.195199941] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.219990800] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.245328443] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.270611045] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.295188917] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.320252580] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.345056702] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.370558022] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.394996939] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.420003303] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.445135167] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.470923996] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.495057358] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.520531862] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.545235656] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.570190249] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.596565013] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.620245958] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.645054754] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.670872614] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.695046615] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.720364062] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.745357329] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.770207729] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.794997817] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.820098520] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.844981661] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.870367823] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.895415387] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.919986480] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.944935875] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.970154382] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741721.995052502] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.019855521] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.045062575] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.070021632] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.096677356] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.119988843] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.145024182] [state_machine]: O_FREE False, obs dist to ot lane: 0.19805906466800802 m
+[state_machine-2] [INFO] [1796741722.170358996] [state_machine]: O_FREE False, obs dist to ot lane: 0.19805906466800802 m
+[state_machine-2] [INFO] [1796741722.195128503] [state_machine]: O_FREE False, obs dist to ot lane: 0.19810081031779342 m
+[state_machine-2] [INFO] [1796741722.220040004] [state_machine]: O_FREE False, obs dist to ot lane: 0.19810081031779342 m
+[state_machine-2] [INFO] [1796741722.245111850] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.270261835] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.295389493] [state_machine]: O_FREE False, obs dist to ot lane: 0.19808725377847528 m
+[state_machine-2] [INFO] [1796741722.319987688] [state_machine]: O_FREE False, obs dist to ot lane: 0.19808725377847528 m
+[state_machine-2] [INFO] [1796741722.345005257] [state_machine]: O_FREE False, obs dist to ot lane: 0.1981371847951617 m
+[state_machine-2] [INFO] [1796741722.370455634] [state_machine]: O_FREE False, obs dist to ot lane: 0.1981371847951617 m
+[state_machine-2] [INFO] [1796741722.395040522] [state_machine]: O_FREE False, obs dist to ot lane: 0.19807373199327669 m
+[state_machine-2] [INFO] [1796741722.419865013] [state_machine]: O_FREE False, obs dist to ot lane: 0.19807373199327669 m
+[state_machine-2] [INFO] [1796741722.445025918] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.470458368] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.510174369] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.523658137] [state_machine]: O_FREE False, obs dist to ot lane: 0.19841960400145886 m
+[state_machine-2] [INFO] [1796741722.545092352] [state_machine]: O_FREE False, obs dist to ot lane: 0.19845044536256637 m
+[state_machine-2] [INFO] [1796741722.570283986] [state_machine]: O_FREE False, obs dist to ot lane: 0.19845044536256637 m
+[state_machine-2] [INFO] [1796741722.597411561] [state_machine]: O_FREE False, obs dist to ot lane: 0.19849250882975977 m
+[state_machine-2] [INFO] [1796741722.620112775] [state_machine]: O_FREE False, obs dist to ot lane: 0.19849250882975977 m
+[state_machine-2] [INFO] [1796741722.645644733] [state_machine]: O_FREE False, obs dist to ot lane: 0.1991222145317304 m
+[state_machine-2] [INFO] [1796741722.670852864] [state_machine]: O_FREE False, obs dist to ot lane: 0.1991222145317304 m
+[state_machine-2] [INFO] [1796741722.695234241] [state_machine]: O_FREE False, obs dist to ot lane: 0.19953159339378587 m
+[state_machine-2] [INFO] [1796741722.720406773] [state_machine]: O_FREE False, obs dist to ot lane: 0.19953159339378587 m
+[state_machine-2] [INFO] [1796741722.745434297] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.770429933] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.795096946] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.820020386] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.845117498] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.870553649] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.896172763] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.920482434] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.945724829] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.970431066] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741722.995193831] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.020312165] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.045239373] [state_machine]: O_FREE False, obs dist to ot lane: 0.1987920124859131 m
+[state_machine-2] [INFO] [1796741723.070542300] [state_machine]: O_FREE False, obs dist to ot lane: 0.1987920124859131 m
+[state_machine-2] [INFO] [1796741723.097307159] [state_machine]: O_FREE False, obs dist to ot lane: 0.19917168596595708 m
+[state_machine-2] [INFO] [1796741723.120113724] [state_machine]: O_FREE False, obs dist to ot lane: 0.19917168596595708 m
+[state_machine-2] [INFO] [1796741723.145436828] [state_machine]: O_FREE False, obs dist to ot lane: 0.19951395844531417 m
+[state_machine-2] [INFO] [1796741723.170738047] [state_machine]: O_FREE False, obs dist to ot lane: 0.19951395844531417 m
+[state_machine-2] [INFO] [1796741723.195078647] [state_machine]: O_FREE False, obs dist to ot lane: 0.19950976412598762 m
+[state_machine-2] [INFO] [1796741723.220362738] [state_machine]: O_FREE False, obs dist to ot lane: 0.19950976412598762 m
+[state_machine-2] [INFO] [1796741723.245966434] [state_machine]: O_FREE False, obs dist to ot lane: 0.19975236244490388 m
+[state_machine-2] [INFO] [1796741723.270852312] [state_machine]: O_FREE False, obs dist to ot lane: 0.19975236244490388 m
+[state_machine-2] [INFO] [1796741723.295034588] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.320434848] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.345176646] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.370148624] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.395196023] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.420269623] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.445302722] [state_machine]: O_FREE False, obs dist to ot lane: 0.19948968481089227 m
+[state_machine-2] [INFO] [1796741723.470678589] [state_machine]: O_FREE False, obs dist to ot lane: 0.19948968481089227 m
+[state_machine-2] [INFO] [1796741723.495580491] [state_machine]: O_FREE False, obs dist to ot lane: 0.1988243111889322 m
+[state_machine-2] [INFO] [1796741723.520166701] [state_machine]: O_FREE False, obs dist to ot lane: 0.1988243111889322 m
+[state_machine-2] [INFO] [1796741723.545214992] [state_machine]: O_FREE False, obs dist to ot lane: 0.19883386788289928 m
+[state_machine-2] [INFO] [1796741723.570533340] [state_machine]: O_FREE False, obs dist to ot lane: 0.19883386788289928 m
+[state_machine-2] [INFO] [1796741723.597359897] [state_machine]: O_FREE False, obs dist to ot lane: 0.1982015423473668 m
+[state_machine-2] [INFO] [1796741723.620099353] [state_machine]: O_FREE False, obs dist to ot lane: 0.1982015423473668 m
+[state_machine-2] [INFO] [1796741723.645087927] [state_machine]: O_FREE False, obs dist to ot lane: 0.198211422010743 m
+[state_machine-2] [INFO] [1796741723.670179776] [state_machine]: O_FREE False, obs dist to ot lane: 0.198211422010743 m
+[state_machine-2] [INFO] [1796741723.695172089] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.720180350] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.745136337] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.770701499] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.795224014] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.820185922] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.845733291] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.872112206] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.895185703] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.920598837] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741723.945274743] [state_machine]: O_FREE False, obs dist to ot lane: 0.1983375193458061 m
+[state_machine-2] [INFO] [1796741723.970650626] [state_machine]: O_FREE False, obs dist to ot lane: 0.1983375193458061 m
+[state_machine-2] [INFO] [1796741723.997069688] [state_machine]: O_FREE False, obs dist to ot lane: 0.1983109140206219 m
+[state_machine-2] [INFO] [1796741724.020832469] [state_machine]: O_FREE False, obs dist to ot lane: 0.1983109140206219 m
+[state_machine-2] [INFO] [1796741724.045270095] [state_machine]: O_FREE False, obs dist to ot lane: 0.1983166470755886 m
+[state_machine-2] [INFO] [1796741724.070430149] [state_machine]: O_FREE False, obs dist to ot lane: 0.1983166470755886 m
+[state_machine-2] [INFO] [1796741724.099257625] [state_machine]: O_FREE False, obs dist to ot lane: 0.19833156908324326 m
+[state_machine-2] [INFO] [1796741724.120241221] [state_machine]: O_FREE False, obs dist to ot lane: 0.19833156908324326 m
+[state_machine-2] [INFO] [1796741724.145233064] [state_machine]: O_FREE False, obs dist to ot lane: 0.19849072075364385 m
+[state_machine-2] [INFO] [1796741724.170328688] [state_machine]: O_FREE False, obs dist to ot lane: 0.19849072075364385 m
+[state_machine-2] [INFO] [1796741724.204483279] [state_machine]: O_FREE False, obs dist to ot lane: 0.19849072075364385 m
+[state_machine-2] [INFO] [1796741724.220325092] [state_machine]: O_FREE False, obs dist to ot lane: 0.1984881635134574 m
+[state_machine-2] [INFO] [1796741724.245467322] [state_machine]: O_FREE False, obs dist to ot lane: 0.19903464377431596 m
+[state_machine-2] [INFO] [1796741724.270455721] [state_machine]: O_FREE False, obs dist to ot lane: 0.19903464377431596 m
+[state_machine-2] [INFO] [1796741724.295548607] [state_machine]: O_FREE False, obs dist to ot lane: 0.19903496405550766 m
+[state_machine-2] [INFO] [1796741724.320846743] [state_machine]: O_FREE False, obs dist to ot lane: 0.19903496405550766 m
+[state_machine-2] [INFO] [1796741724.345466963] [state_machine]: O_FREE False, obs dist to ot lane: 0.1994712125615208 m
+[state_machine-2] [INFO] [1796741724.370934059] [state_machine]: O_FREE False, obs dist to ot lane: 0.1994712125615208 m
+[state_machine-2] [INFO] [1796741724.395235695] [state_machine]: O_FREE False, obs dist to ot lane: 0.19946747382432098 m
+[state_machine-2] [INFO] [1796741724.420486811] [state_machine]: O_FREE False, obs dist to ot lane: 0.19946747382432098 m
+[state_machine-2] [INFO] [1796741724.446478911] [state_machine]: O_FREE False, obs dist to ot lane: 0.19963488908946275 m
+[state_machine-2] [INFO] [1796741724.470839361] [state_machine]: O_FREE False, obs dist to ot lane: 0.19963488908946275 m
+[state_machine-2] [INFO] [1796741724.495242409] [state_machine]: O_FREE False, obs dist to ot lane: 0.1996329700459237 m
+[state_machine-2] [INFO] [1796741724.520091353] [state_machine]: O_FREE False, obs dist to ot lane: 0.1996329700459237 m
+[state_machine-2] [INFO] [1796741724.545064993] [state_machine]: O_FREE False, obs dist to ot lane: 0.199173997156939 m
+[state_machine-2] [INFO] [1796741724.570220438] [state_machine]: O_FREE False, obs dist to ot lane: 0.199173997156939 m
+[state_machine-2] [INFO] [1796741724.598709283] [state_machine]: O_FREE False, obs dist to ot lane: 0.199173997156939 m
+[state_machine-2] [INFO] [1796741724.620087337] [state_machine]: O_FREE False, obs dist to ot lane: 0.19916800924693315 m
+[state_machine-2] [INFO] [1796741724.645093579] [state_machine]: O_FREE False, obs dist to ot lane: 0.19910060534799415 m
+[state_machine-2] [INFO] [1796741724.670285794] [state_machine]: O_FREE False, obs dist to ot lane: 0.19910060534799415 m
+[state_machine-2] [INFO] [1796741724.695196705] [state_machine]: O_FREE False, obs dist to ot lane: 0.19852775595933575 m
+[state_machine-2] [INFO] [1796741724.720190975] [state_machine]: O_FREE False, obs dist to ot lane: 0.19852775595933575 m
+[state_machine-2] [INFO] [1796741724.745092979] [state_machine]: O_FREE False, obs dist to ot lane: 0.19825323092352518 m
+[state_machine-2] [INFO] [1796741724.770529627] [state_machine]: O_FREE False, obs dist to ot lane: 0.19825323092352518 m
+[state_machine-2] [INFO] [1796741724.795259483] [state_machine]: O_FREE False, obs dist to ot lane: 0.19826729190978848 m
+[state_machine-2] [INFO] [1796741724.820314811] [state_machine]: O_FREE False, obs dist to ot lane: 0.19826729190978848 m
+[state_machine-2] [INFO] [1796741724.845390154] [state_machine]: O_FREE False, obs dist to ot lane: 0.19890578242788454 m
+[state_machine-2] [INFO] [1796741724.870382370] [state_machine]: O_FREE False, obs dist to ot lane: 0.19890578242788454 m
+[state_machine-2] [INFO] [1796741724.895092521] [state_machine]: O_FREE False, obs dist to ot lane: 0.19892723295408288 m
+[state_machine-2] [INFO] [1796741724.920486188] [state_machine]: O_FREE False, obs dist to ot lane: 0.19892723295408288 m
+[state_machine-2] [INFO] [1796741724.945215805] [state_machine]: O_FREE False, obs dist to ot lane: 0.19891982012239057 m
+[state_machine-2] [INFO] [1796741724.970351443] [state_machine]: O_FREE False, obs dist to ot lane: 0.19891982012239057 m
+[state_machine-2] [INFO] [1796741724.995245462] [state_machine]: O_FREE False, obs dist to ot lane: 0.19815437478916845 m
+[state_machine-2] [INFO] [1796741725.020176121] [state_machine]: O_FREE False, obs dist to ot lane: 0.19815437478916845 m
+[state_machine-2] [INFO] [1796741725.045246545] [state_machine]: O_FREE False, obs dist to ot lane: 0.19817692970134126 m
+[state_machine-2] [INFO] [1796741725.070494075] [state_machine]: O_FREE False, obs dist to ot lane: 0.19817692970134126 m
+[state_machine-2] [INFO] [1796741725.098001079] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.120181623] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.145103886] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.170800798] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.195246677] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.220364361] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.245288487] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.270845263] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.295722631] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.320164162] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.345399669] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.370896552] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.395620148] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.420522503] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.445233406] [state_machine]: O_FREE False, obs dist to ot lane: 0.1990273145026673 m
+[state_machine-2] [INFO] [1796741725.470538184] [state_machine]: O_FREE False, obs dist to ot lane: 0.1990273145026673 m
+[state_machine-2] [INFO] [1796741725.495225141] [state_machine]: O_FREE False, obs dist to ot lane: 0.1993069957058291 m
+[state_machine-2] [INFO] [1796741725.520078613] [state_machine]: O_FREE False, obs dist to ot lane: 0.1993069957058291 m
+[state_machine-2] [INFO] [1796741725.545146632] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.570344669] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.597011470] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.620441011] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.645339770] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.670287321] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741725.695294154] [state_machine]: O_FREE False, obs dist to ot lane: 0.1996506106672424 m
+[state_machine-2] [INFO] [1796741725.720441444] [state_machine]: O_FREE False, obs dist to ot lane: 0.1996506106672424 m
+[state_machine-2] [INFO] [1796741725.745062465] [state_machine]: O_FREE False, obs dist to ot lane: 0.19917792203997292 m
+[state_machine-2] [INFO] [1796741725.770582412] [state_machine]: O_FREE False, obs dist to ot lane: 0.19917792203997292 m
+[state_machine-2] [INFO] [1796741725.795649440] [state_machine]: O_FREE False, obs dist to ot lane: 0.19921302314431213 m
+[state_machine-2] [INFO] [1796741725.820149886] [state_machine]: O_FREE False, obs dist to ot lane: 0.19921302314431213 m
+[state_machine-2] [INFO] [1796741725.845158366] [state_machine]: O_FREE False, obs dist to ot lane: 0.19864306144949276 m
+[state_machine-2] [INFO] [1796741725.876961173] [state_machine]: O_FREE False, obs dist to ot lane: 0.19864306144949276 m
+[state_machine-2] [INFO] [1796741725.895339265] [state_machine]: O_FREE False, obs dist to ot lane: 0.19860904793858433 m
+[state_machine-2] [INFO] [1796741725.919988817] [state_machine]: O_FREE False, obs dist to ot lane: 0.19860904793858433 m
+[state_machine-2] [INFO] [1796741725.945227546] [state_machine]: O_FREE False, obs dist to ot lane: 0.19828529410975002 m
+[state_machine-2] [INFO] [1796741725.970988766] [state_machine]: O_FREE False, obs dist to ot lane: 0.19828529410975002 m
+[state_machine-2] [INFO] [1796741725.995056221] [state_machine]: O_FREE False, obs dist to ot lane: 0.19824991866600727 m
+[state_machine-2] [INFO] [1796741726.020242646] [state_machine]: O_FREE False, obs dist to ot lane: 0.19824991866600727 m
+[state_machine-2] [INFO] [1796741726.045262460] [state_machine]: O_FREE False, obs dist to ot lane: 0.19913846155021217 m
+[state_machine-2] [INFO] [1796741726.070329912] [state_machine]: O_FREE False, obs dist to ot lane: 0.19913846155021217 m
+[state_machine-2] [INFO] [1796741726.096906802] [state_machine]: O_FREE False, obs dist to ot lane: 0.19873336896166946 m
+[state_machine-2] [INFO] [1796741726.120716242] [state_machine]: O_FREE False, obs dist to ot lane: 0.19873336896166946 m
+[state_machine-2] [INFO] [1796741726.145103779] [state_machine]: O_FREE False, obs dist to ot lane: 0.19814986116996453 m
+[state_machine-2] [INFO] [1796741726.170136350] [state_machine]: O_FREE False, obs dist to ot lane: 0.19814986116996453 m
+[state_machine-2] [INFO] [1796741726.195157982] [state_machine]: O_FREE False, obs dist to ot lane: 0.1982404346618573 m
+[state_machine-2] [INFO] [1796741726.220087000] [state_machine]: O_FREE False, obs dist to ot lane: 0.1982404346618573 m
+[state_machine-2] [INFO] [1796741726.245408073] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.270931219] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.295892814] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.320210413] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.345598944] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.370426038] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.395182504] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.419998923] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.445081365] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.470406361] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.495136036] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.519891298] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.545137209] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.570385013] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.597196357] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.620127622] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.645018131] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.670336662] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.695014547] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.720095987] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.745282935] [state_machine]: O_FREE False, obs dist to ot lane: 0.19910343277103007 m
+[state_machine-2] [INFO] [1796741726.770332340] [state_machine]: O_FREE False, obs dist to ot lane: 0.19910343277103007 m
+[state_machine-2] [INFO] [1796741726.795172189] [state_machine]: O_FREE False, obs dist to ot lane: 0.1991025768911835 m
+[state_machine-2] [INFO] [1796741726.820235885] [state_machine]: O_FREE False, obs dist to ot lane: 0.1991025768911835 m
+[state_machine-2] [INFO] [1796741726.845295926] [state_machine]: O_FREE False, obs dist to ot lane: 0.19910325912245505 m
+[state_machine-2] [INFO] [1796741726.870643112] [state_machine]: O_FREE False, obs dist to ot lane: 0.19910325912245505 m
+[state_machine-2] [INFO] [1796741726.895166298] [state_machine]: O_FREE False, obs dist to ot lane: 0.19996136811221155 m
+[state_machine-2] [INFO] [1796741726.920119673] [state_machine]: O_FREE False, obs dist to ot lane: 0.19996136811221155 m
+[state_machine-2] [INFO] [1796741726.945069714] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.969997189] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741726.994996688] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.020629099] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.045197673] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.070528447] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.098287246] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.120058634] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.145105000] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.170982427] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.195171684] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.219983025] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.244938907] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.270637362] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.294998924] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.320064089] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.345446552] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.370566198] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.395401289] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.420497130] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.445214627] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.470255050] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.495105056] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.520011225] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.545087604] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.570150722] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.595728202] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.619935955] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.645097638] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.670537731] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.695192959] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.720097795] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.745048488] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.770245273] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.795107375] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.820123212] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.845145138] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.870042931] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741727.894939327] [state_machine]: O_FREE False, obs dist to ot lane: 0.19800742213194092 m
+[state_machine-2] [INFO] [1796741727.920355826] [state_machine]: O_FREE False, obs dist to ot lane: 0.19800742213194092 m
+[state_machine-2] [INFO] [1796741727.945648384] [state_machine]: O_FREE False, obs dist to ot lane: 0.19803576496939582 m
+[state_machine-2] [INFO] [1796741727.970152677] [state_machine]: O_FREE False, obs dist to ot lane: 0.19803576496939582 m
+[state_machine-2] [INFO] [1796741727.995121188] [state_machine]: O_FREE False, obs dist to ot lane: 0.19803345102197842 m
+[state_machine-2] [INFO] [1796741728.020015555] [state_machine]: O_FREE False, obs dist to ot lane: 0.19803345102197842 m
+[state_machine-2] [INFO] [1796741728.045260988] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.070224043] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.097101478] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.120067606] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.145041930] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.170356494] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.195098448] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.220209085] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.245085973] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.280471640] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.295844267] [state_machine]: O_FREE False, obs dist to ot lane: 0.19960024031597123 m
+[state_machine-2] [INFO] [1796741728.320333655] [state_machine]: O_FREE False, obs dist to ot lane: 0.19960024031597123 m
+[state_machine-2] [INFO] [1796741728.344968392] [state_machine]: O_FREE False, obs dist to ot lane: 0.19844055383066636 m
+[state_machine-2] [INFO] [1796741728.370298835] [state_machine]: O_FREE False, obs dist to ot lane: 0.19844055383066636 m
+[state_machine-2] [INFO] [1796741728.395019169] [state_machine]: O_FREE False, obs dist to ot lane: 0.19843235334935444 m
+[state_machine-2] [INFO] [1796741728.420001796] [state_machine]: O_FREE False, obs dist to ot lane: 0.19843235334935444 m
+[state_machine-2] [INFO] [1796741728.445099410] [state_machine]: O_FREE False, obs dist to ot lane: 0.19909546943647324 m
+[state_machine-2] [INFO] [1796741728.471662713] [state_machine]: O_FREE False, obs dist to ot lane: 0.19909546943647324 m
+[state_machine-2] [INFO] [1796741728.495054965] [state_machine]: O_FREE False, obs dist to ot lane: 0.19945993614581056 m
+[state_machine-2] [INFO] [1796741728.520121416] [state_machine]: O_FREE False, obs dist to ot lane: 0.19945993614581056 m
+[state_machine-2] [INFO] [1796741728.545165908] [state_machine]: O_FREE False, obs dist to ot lane: 0.19946086761588955 m
+[state_machine-2] [INFO] [1796741728.570233737] [state_machine]: O_FREE False, obs dist to ot lane: 0.19946086761588955 m
+[state_machine-2] [INFO] [1796741728.595433534] [state_machine]: O_FREE False, obs dist to ot lane: 0.19945748917818584 m
+[state_machine-2] [INFO] [1796741728.620048580] [state_machine]: O_FREE False, obs dist to ot lane: 0.19945748917818584 m
+[state_machine-2] [INFO] [1796741728.645056997] [state_machine]: O_FREE False, obs dist to ot lane: 0.19821618081523518 m
+[state_machine-2] [INFO] [1796741728.670256215] [state_machine]: O_FREE False, obs dist to ot lane: 0.19821618081523518 m
+[state_machine-2] [INFO] [1796741728.695061394] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.720343546] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.745008132] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.770344489] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.794998367] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.819956472] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.845099593] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.870340903] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.895057701] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.919852796] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.945083837] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.970030986] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741728.995121490] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.019929690] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.045009064] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.070375004] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.097706185] [state_machine]: O_FREE False, obs dist to ot lane: 0.19868138128809038 m
+[state_machine-2] [INFO] [1796741729.120120681] [state_machine]: O_FREE False, obs dist to ot lane: 0.19868138128809038 m
+[state_machine-2] [INFO] [1796741729.145130190] [state_machine]: O_FREE False, obs dist to ot lane: 0.19868299199120837 m
+[state_machine-2] [INFO] [1796741729.170308285] [state_machine]: O_FREE False, obs dist to ot lane: 0.19868299199120837 m
+[state_machine-2] [INFO] [1796741729.195069416] [state_machine]: O_FREE False, obs dist to ot lane: 0.1986806733732414 m
+[state_machine-2] [INFO] [1796741729.220087678] [state_machine]: O_FREE False, obs dist to ot lane: 0.1986806733732414 m
+[state_machine-2] [INFO] [1796741729.245098941] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.270287506] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.295020570] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.320543927] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.345007526] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.370183278] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.395085635] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.419909568] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.445105645] [state_machine]: O_FREE False, obs dist to ot lane: 0.19908682751999635 m
+[state_machine-2] [INFO] [1796741729.470208447] [state_machine]: O_FREE False, obs dist to ot lane: 0.19908682751999635 m
+[state_machine-2] [INFO] [1796741729.495215752] [state_machine]: O_FREE False, obs dist to ot lane: 0.19982726675715085 m
+[state_machine-2] [INFO] [1796741729.519997786] [state_machine]: O_FREE False, obs dist to ot lane: 0.19982726675715085 m
+[state_machine-2] [INFO] [1796741729.545023267] [state_machine]: O_FREE False, obs dist to ot lane: 0.1998377910096162 m
+[state_machine-2] [INFO] [1796741729.570422536] [state_machine]: O_FREE False, obs dist to ot lane: 0.1998377910096162 m
+[state_machine-2] [INFO] [1796741729.599385238] [state_machine]: O_FREE False, obs dist to ot lane: 0.1998315671578597 m
+[state_machine-2] [INFO] [1796741729.620017060] [state_machine]: O_FREE False, obs dist to ot lane: 0.1998315671578597 m
+[state_machine-2] [INFO] [1796741729.645156902] [state_machine]: O_FREE False, obs dist to ot lane: 0.19832510910283144 m
+[state_machine-2] [INFO] [1796741729.670733867] [state_machine]: O_FREE False, obs dist to ot lane: 0.19832510910283144 m
+[state_machine-2] [INFO] [1796741729.695151150] [state_machine]: O_FREE False, obs dist to ot lane: 0.19831379242147384 m
+[state_machine-2] [INFO] [1796741729.720097040] [state_machine]: O_FREE False, obs dist to ot lane: 0.19831379242147384 m
+[state_machine-2] [INFO] [1796741729.745103473] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.770755143] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.795165124] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.820136950] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.845337216] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.870228680] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.895020238] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.919922494] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.945229783] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.970117050] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741729.994928667] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.020001602] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.045121753] [state_machine]: O_FREE False, obs dist to ot lane: 0.1985496483519227 m
+[state_machine-2] [INFO] [1796741730.070931448] [state_machine]: O_FREE False, obs dist to ot lane: 0.1985496483519227 m
+[state_machine-2] [INFO] [1796741730.095795258] [state_machine]: O_FREE False, obs dist to ot lane: 0.1988450328077423 m
+[state_machine-2] [INFO] [1796741730.120020801] [state_machine]: O_FREE False, obs dist to ot lane: 0.1988450328077423 m
+[state_machine-2] [INFO] [1796741730.145193441] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.170648054] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.195273011] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.220052877] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.244978626] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.270403795] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.295119326] [state_machine]: O_FREE False, obs dist to ot lane: 0.19997964523028855 m
+[state_machine-2] [INFO] [1796741730.320154156] [state_machine]: O_FREE False, obs dist to ot lane: 0.19997964523028855 m
+[state_machine-2] [INFO] [1796741730.345196426] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.370270059] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.395211476] [state_machine]: O_FREE False, obs dist to ot lane: 0.19999124624159575 m
+[state_machine-2] [INFO] [1796741730.420149900] [state_machine]: O_FREE False, obs dist to ot lane: 0.19999124624159575 m
+[state_machine-2] [INFO] [1796741730.445083556] [state_machine]: O_FREE False, obs dist to ot lane: 0.19841054614254436 m
+[state_machine-2] [INFO] [1796741730.470169845] [state_machine]: O_FREE False, obs dist to ot lane: 0.19841054614254436 m
+[state_machine-2] [INFO] [1796741730.495096632] [state_machine]: O_FREE False, obs dist to ot lane: 0.19878895985418413 m
+[state_machine-2] [INFO] [1796741730.519954151] [state_machine]: O_FREE False, obs dist to ot lane: 0.19878895985418413 m
+[state_machine-2] [INFO] [1796741730.545119149] [state_machine]: O_FREE False, obs dist to ot lane: 0.19997337380690894 m
+[state_machine-2] [INFO] [1796741730.570166139] [state_machine]: O_FREE False, obs dist to ot lane: 0.19997337380690894 m
+[state_machine-2] [INFO] [1796741730.596289089] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.619903624] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.645037359] [state_machine]: O_FREE False, obs dist to ot lane: 0.19970303861743577 m
+[state_machine-2] [INFO] [1796741730.670587874] [state_machine]: O_FREE False, obs dist to ot lane: 0.19970303861743577 m
+[state_machine-2] [INFO] [1796741730.705750943] [state_machine]: O_FREE False, obs dist to ot lane: 0.19970303861743577 m
+[state_machine-2] [INFO] [1796741730.720139351] [state_machine]: O_FREE False, obs dist to ot lane: 0.19968427120039914 m
+[state_machine-2] [INFO] [1796741730.745004117] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.770203078] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.795098464] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.820019933] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.844979526] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.870313973] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.895183983] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.920109612] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.945105060] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.970117554] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741730.995192813] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.019915940] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.045082039] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.070460782] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.096047024] [state_machine]: O_FREE False, obs dist to ot lane: 0.19890098627407182 m
+[state_machine-2] [INFO] [1796741731.120088222] [state_machine]: O_FREE False, obs dist to ot lane: 0.19890098627407182 m
+[state_machine-2] [INFO] [1796741731.145103241] [state_machine]: O_FREE False, obs dist to ot lane: 0.1991973318094956 m
+[state_machine-2] [INFO] [1796741731.170197843] [state_machine]: O_FREE False, obs dist to ot lane: 0.1991973318094956 m
+[state_machine-2] [INFO] [1796741731.195342167] [state_machine]: O_FREE False, obs dist to ot lane: 0.19952945168772349 m
+[state_machine-2] [INFO] [1796741731.220156511] [state_machine]: O_FREE False, obs dist to ot lane: 0.19952945168772349 m
+[state_machine-2] [INFO] [1796741731.245169143] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.270208804] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.295181098] [state_machine]: O_FREE False, obs dist to ot lane: 0.19917481900311912 m
+[state_machine-2] [INFO] [1796741731.320632984] [state_machine]: O_FREE False, obs dist to ot lane: 0.19917481900311912 m
+[state_machine-2] [INFO] [1796741731.345016294] [state_machine]: O_FREE False, obs dist to ot lane: 0.19922703264436442 m
+[state_machine-2] [INFO] [1796741731.370338738] [state_machine]: O_FREE False, obs dist to ot lane: 0.19922703264436442 m
+[state_machine-2] [INFO] [1796741731.395098371] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.420193469] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.445293819] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.470205084] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.495062769] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.520108069] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.545133678] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.570364582] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.597914963] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.620047246] [state_machine]: O_FREE False, obs dist to ot lane: 0.2 m
+[state_machine-2] [INFO] [1796741731.645023563] [state_machine]: O_FREE False, obs dist to ot lane: 0.19854954957619578 m
+[state_machine-2] [INFO] [1796741731.670275008] [state_machine]: O_FREE False, obs dist to ot lane: 0.19854954957619578 m
+[state_machine-2] [INFO] [1796741731.695104561] [state_machine]: O_FREE False, obs dist to ot lane: 0.19994763560813109 m
+[state_machine-2] [INFO] [1796741731.720122170] [state_machine]: O_FREE False, obs dist to ot lane: 0.19994763560813109 m
+[state_machine-2] [INFO] [1796741731.745106877] [state_machine]: O_FREE False, obs dist to ot lane: 0.19990501610277178 m
+[state_machine-2] [INFO] [1796741731.770450685] [state_machine]: O_FREE False, obs dist to ot lane: 0.19990501610277178 m
+[state_machine-2] [INFO] [1796741731.795217489] [state_machine]: O_FREE False, obs dist to ot lane: 0.1995564339240682 m
+[state_machine-2] [INFO] [1796741731.820262229] [state_machine]: O_FREE False, obs dist to ot lane: 0.1995564339240682 m
+[state_machine-2] [INFO] [1796741731.845239221] [state_machine]: O_FREE False, obs dist to ot lane: 0.19949458899713204 m
+[state_machine-2] [INFO] [1796741731.870363583] [state_machine]: O_FREE False, obs dist to ot lane: 0.19949458899713204 m
+[state_machine-2] [INFO] [1796741731.895270563] [state_machine]: O_FREE False, obs dist to ot lane: 0.1993700097813084 m
+[state_machine-2] [INFO] [1796741731.920150080] [state_machine]: O_FREE False, obs dist to ot lane: 0.1993700097813084 m
+[state_machine-2] [INFO] [1796741731.945663850] [state_machine]: O_FREE False, obs dist to ot lane: 0.1992087630233509 m
+[state_machine-2] [INFO] [1796741731.970724060] [state_machine]: O_FREE False, obs dist to ot lane: 0.1992087630233509 m
+[state_machine-2] [INFO] [1796741731.995183742] [state_machine]: O_FREE False, obs dist to ot lane: 0.19888992989485973 m
+[state_machine-2] [INFO] [1796741732.020088707] [state_machine]: O_FREE False, obs dist to ot lane: 0.19888992989485973 m
+[state_machine-2] [INFO] [1796741732.045144509] [state_machine]: O_FREE False, obs dist to ot lane: 0.19934513779322496 m
+[state_machine-2] [INFO] [1796741791.682857317] [state_machine]: OT flag changed: Overtaking_sector0.ot_flag False
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [detect-4]: sending signal 'SIGINT' to process[detect-4]
+[INFO] [spline_planner-3]: sending signal 'SIGINT' to process[spline_planner-3]
+[INFO] [state_machine-2]: sending signal 'SIGINT' to process[state_machine-2]
+[INFO] [controller-1]: sending signal 'SIGINT' to process[controller-1]
+[detect-4] Exception ignored in: <module 'threading' from '/usr/lib/python3.12/threading.py'>
+[detect-4] Traceback (most recent call last):
+[detect-4]   File "/usr/lib/python3.12/threading.py", line 1622, in _shutdown
+[spline_planner-3] Traceback (most recent call last):
+[spline_planner-3]   File "~/ws/install/spline_planner/lib/spline_planner/spline_planner", line 33, in <module>
+[spline_planner-3]     sys.exit(load_entry_point('spline-planner', 'console_scripts', 'spline_planner')())
+[spline_planner-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "~/ws/build/spline_planner/spline_planner/spline_planner.py", line 643, in main
+[state_machine-2] Traceback (most recent call last):
+[state_machine-2]   File "~/ws/install/state_machine/lib/state_machine/state_machine", line 33, in <module>
+[state_machine-2]     sys.exit(load_entry_point('state-machine', 'console_scripts', 'state_machine')())
+[detect-4]     lock.acquire()
+[detect-4] KeyboardInterrupt: 
+[state_machine-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "~/ws/build/state_machine/state_machine/state_machine.py", line 571, in main
+[state_machine-2]     rclpy.spin(state_machine)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[state_machine-2]     executor.spin_once()
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[state_machine-2]     self._spin_once_impl(timeout_sec)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 924, in _spin_once_impl
+[spline_planner-3]     rclpy.spin(spline_planner)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[spline_planner-3]     executor.spin_once()
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[spline_planner-3]     self._spin_once_impl(timeout_sec)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[spline_planner-3]     handler, entity, node = self.wait_for_ready_callbacks(
+[spline_planner-3]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[spline_planner-3]     return next(self._cb_iter)
+[state_machine-2]     handler()
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 270, in __call__
+[state_machine-2]     self._execute_coroutine_step(self._handler)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[controller-1] Traceback (most recent call last):
+[controller-1]   File "~/ws/install/controller/lib/controller/controller", line 33, in <module>
+[spline_planner-3]            ^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[state_machine-2]     result = coro.send(None)
+[state_machine-2]              ^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 600, in handler
+[state_machine-2]     await call_coroutine()
+[controller-1]     sys.exit(load_entry_point('controller', 'console_scripts', 'controller')())
+[controller-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "~/ws/build/controller/controller/controller_manager.py", line 745, in main
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 462, in _execute
+[spline_planner-3]     wait_set.wait(timeout_nsec)
+[spline_planner-3] KeyboardInterrupt
+[controller-1]     rclpy.spin(node)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[state_machine-2]     await await_or_execute(tmr.callback)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 116, in await_or_execute
+[state_machine-2]     return callback(*args)
+[controller-1]     executor.spin_once()
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[state_machine-2]            ^^^^^^^^^^^^^^^
+[state_machine-2]   File "~/ws/build/state_machine/state_machine/state_machine.py", line 552, in main_loop_callback
+[controller-1]     self._spin_once_impl(timeout_sec)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[state_machine-2]     self.visualize_state(state=self.state)
+[state_machine-2]   File "~/ws/build/state_machine/state_machine/state_machine.py", line 507, in visualize_state
+[state_machine-2]     mrk = Marker()
+[state_machine-2]           ^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/visualization_msgs/msg/_marker.py", line 341, in __init__
+[state_machine-2]     from visualization_msgs.msg import MeshFile
+[state_machine-2]   File "<frozen importlib._bootstrap>", line 1390, in _handle_fromlist
+[state_machine-2] KeyboardInterrupt
+[controller-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[controller-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[controller-1]     return next(self._cb_iter)
+[controller-1]            ^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 695, in _wait_for_ready_callbacks
+[controller-1]     waitables.extend(filter(self.can_execute, node.waitables))
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 629, in can_execute
+[controller-1]     return not entity._executor_event and entity.callback_group.can_execute(entity)
+[controller-1]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/callback_groups.py", line 101, in can_execute
+[controller-1]     def can_execute(self, entity):
+[controller-1] 
+[controller-1] KeyboardInterrupt
+[ERROR] [state_machine-2]: process has died [pid 2715, exit code -2, cmd '~/ws/install/state_machine/lib/state_machine/state_machine --ros-args -r __node:=state_machine --params-file ~/ws/install/stack_master/share/stack_master/config/state_machine_params.yaml --params-file /tmp/launch_params_hz189g20'].
+[ERROR] [spline_planner-3]: process has died [pid 2716, exit code -2, cmd '~/ws/install/spline_planner/lib/spline_planner/spline_planner --ros-args -r __node:=spline_planner'].
+[ERROR] [controller-1]: process has died [pid 2714, exit code -2, cmd '~/ws/install/controller/lib/controller/controller --ros-args -r __node:=controller --params-file /tmp/launch_params_c6if_5q7 --params-file /tmp/launch_params_1c7m3igf'].
+[ERROR] [detect-4]: process has died [pid 2717, exit code 1, cmd '~/ws/install/perception/lib/perception/detect --ros-args --log-level info --ros-args -r __node:=detect --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].

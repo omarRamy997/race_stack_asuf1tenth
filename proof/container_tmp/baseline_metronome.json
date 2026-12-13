@@ -1,0 +1,1646 @@
+{
+ "epoch_t0": 1796849191.539421,
+ "duration_s": 120.0,
+ "msg_counts": {
+  "/autodrive/roboracer_1/lidar": 2009,
+  "/scan": 1976,
+  "/odom": 1976,
+  "/early_fusion/odom": 1634,
+  "/car_state/odom": 8670,
+  "/car_state/frenet/odom": 8670,
+  "tf:map->base_link": 5448
+ },
+ "n_freezes_bridge_lidar": 3,
+ "freeze_starts_t": [
+  21.639,
+  56.988,
+  92.337
+ ],
+ "freeze_intervals": [
+  35.35,
+  35.35
+ ],
+ "freeze_durations": [
+  3.171,
+  3.162,
+  3.573
+ ],
+ "all_blackouts": [
+  {
+   "signal": "/autodrive/roboracer_1/lidar",
+   "t_last": 21.639,
+   "t_detect": 24.784,
+   "epoch_last": 1796849213.179,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.145,
+    "/scan": 3.145,
+    "/odom": 3.145,
+    "/early_fusion/odom": 3.165,
+    "/car_state/odom": 3.117,
+    "/car_state/frenet/odom": 3.117,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.171,
+   "epoch_resume": 1796849216.349
+  },
+  {
+   "signal": "/scan",
+   "t_last": 21.639,
+   "t_detect": 24.784,
+   "epoch_last": 1796849213.179,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.145,
+    "/scan": 3.145,
+    "/odom": 3.145,
+    "/early_fusion/odom": 3.165,
+    "/car_state/odom": 3.117,
+    "/car_state/frenet/odom": 3.117,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.171,
+   "epoch_resume": 1796849216.349
+  },
+  {
+   "signal": "/odom",
+   "t_last": 21.639,
+   "t_detect": 24.784,
+   "epoch_last": 1796849213.179,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.145,
+    "/scan": 3.145,
+    "/odom": 3.145,
+    "/early_fusion/odom": 3.165,
+    "/car_state/odom": 3.117,
+    "/car_state/frenet/odom": 3.117,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.231,
+   "epoch_resume": 1796849216.409
+  },
+  {
+   "signal": "/early_fusion/odom",
+   "t_last": 21.619,
+   "t_detect": 24.784,
+   "epoch_last": 1796849213.159,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.145,
+    "/scan": 3.145,
+    "/odom": 3.145,
+    "/early_fusion/odom": 3.165,
+    "/car_state/odom": 3.117,
+    "/car_state/frenet/odom": 3.117,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.191,
+   "epoch_resume": 1796849216.349
+  },
+  {
+   "signal": "/car_state/odom",
+   "t_last": 21.667,
+   "t_detect": 24.784,
+   "epoch_last": 1796849213.206,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.145,
+    "/scan": 3.145,
+    "/odom": 3.145,
+    "/early_fusion/odom": 3.165,
+    "/car_state/odom": 3.117,
+    "/car_state/frenet/odom": 3.117,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.123,
+   "epoch_resume": 1796849216.329
+  },
+  {
+   "signal": "/car_state/frenet/odom",
+   "t_last": 21.667,
+   "t_detect": 24.784,
+   "epoch_last": 1796849213.207,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.145,
+    "/scan": 3.145,
+    "/odom": 3.145,
+    "/early_fusion/odom": 3.165,
+    "/car_state/odom": 3.117,
+    "/car_state/frenet/odom": 3.117,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.123,
+   "epoch_resume": 1796849216.329
+  },
+  {
+   "signal": "/autodrive/roboracer_1/lidar",
+   "t_last": 56.988,
+   "t_detect": 60.127,
+   "epoch_last": 1796849248.527,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.139,
+    "/scan": 3.139,
+    "/odom": 3.14,
+    "/early_fusion/odom": 3.108,
+    "/car_state/odom": 3.098,
+    "/car_state/frenet/odom": 3.097,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.162,
+   "epoch_resume": 1796849251.689
+  },
+  {
+   "signal": "/scan",
+   "t_last": 56.988,
+   "t_detect": 60.127,
+   "epoch_last": 1796849248.528,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.139,
+    "/scan": 3.139,
+    "/odom": 3.14,
+    "/early_fusion/odom": 3.108,
+    "/car_state/odom": 3.098,
+    "/car_state/frenet/odom": 3.097,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.161,
+   "epoch_resume": 1796849251.689
+  },
+  {
+   "signal": "/odom",
+   "t_last": 56.987,
+   "t_detect": 60.127,
+   "epoch_last": 1796849248.527,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.139,
+    "/scan": 3.139,
+    "/odom": 3.14,
+    "/early_fusion/odom": 3.108,
+    "/car_state/odom": 3.098,
+    "/car_state/frenet/odom": 3.097,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.203,
+   "epoch_resume": 1796849251.729
+  },
+  {
+   "signal": "/early_fusion/odom",
+   "t_last": 57.02,
+   "t_detect": 60.127,
+   "epoch_last": 1796849248.559,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.139,
+    "/scan": 3.139,
+    "/odom": 3.14,
+    "/early_fusion/odom": 3.108,
+    "/car_state/odom": 3.098,
+    "/car_state/frenet/odom": 3.097,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.13,
+   "epoch_resume": 1796849251.689
+  },
+  {
+   "signal": "/car_state/odom",
+   "t_last": 57.029,
+   "t_detect": 60.127,
+   "epoch_last": 1796849248.569,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.139,
+    "/scan": 3.139,
+    "/odom": 3.14,
+    "/early_fusion/odom": 3.108,
+    "/car_state/odom": 3.098,
+    "/car_state/frenet/odom": 3.097,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.101,
+   "epoch_resume": 1796849251.669
+  },
+  {
+   "signal": "/car_state/frenet/odom",
+   "t_last": 57.03,
+   "t_detect": 60.127,
+   "epoch_last": 1796849248.569,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.139,
+    "/scan": 3.139,
+    "/odom": 3.14,
+    "/early_fusion/odom": 3.108,
+    "/car_state/odom": 3.098,
+    "/car_state/frenet/odom": 3.097,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.1,
+   "epoch_resume": 1796849251.669
+  },
+  {
+   "signal": "/autodrive/roboracer_1/lidar",
+   "t_last": 92.337,
+   "t_detect": 95.889,
+   "epoch_last": 1796849283.877,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.552,
+    "/scan": 3.552,
+    "/odom": 3.553,
+    "/early_fusion/odom": 3.537,
+    "/car_state/odom": 3.523,
+    "/car_state/frenet/odom": 3.522,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.573,
+   "epoch_resume": 1796849287.449
+  },
+  {
+   "signal": "/scan",
+   "t_last": 92.337,
+   "t_detect": 95.889,
+   "epoch_last": 1796849283.877,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.552,
+    "/scan": 3.552,
+    "/odom": 3.553,
+    "/early_fusion/odom": 3.537,
+    "/car_state/odom": 3.523,
+    "/car_state/frenet/odom": 3.522,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.573,
+   "epoch_resume": 1796849287.449
+  },
+  {
+   "signal": "/odom",
+   "t_last": 92.337,
+   "t_detect": 95.889,
+   "epoch_last": 1796849283.876,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.552,
+    "/scan": 3.552,
+    "/odom": 3.553,
+    "/early_fusion/odom": 3.537,
+    "/car_state/odom": 3.523,
+    "/car_state/frenet/odom": 3.522,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.633,
+   "epoch_resume": 1796849287.509
+  },
+  {
+   "signal": "/early_fusion/odom",
+   "t_last": 92.353,
+   "t_detect": 95.889,
+   "epoch_last": 1796849283.892,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.552,
+    "/scan": 3.552,
+    "/odom": 3.553,
+    "/early_fusion/odom": 3.537,
+    "/car_state/odom": 3.523,
+    "/car_state/frenet/odom": 3.522,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.557,
+   "epoch_resume": 1796849287.449
+  },
+  {
+   "signal": "/car_state/odom",
+   "t_last": 92.367,
+   "t_detect": 95.889,
+   "epoch_last": 1796849283.906,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.552,
+    "/scan": 3.552,
+    "/odom": 3.553,
+    "/early_fusion/odom": 3.537,
+    "/car_state/odom": 3.523,
+    "/car_state/frenet/odom": 3.522,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.543,
+   "epoch_resume": 1796849287.449
+  },
+  {
+   "signal": "/car_state/frenet/odom",
+   "t_last": 92.367,
+   "t_detect": 95.889,
+   "epoch_last": 1796849283.907,
+   "ages": {
+    "/autodrive/roboracer_1/lidar": 3.552,
+    "/scan": 3.552,
+    "/odom": 3.553,
+    "/early_fusion/odom": 3.537,
+    "/car_state/odom": 3.523,
+    "/car_state/frenet/odom": 3.522,
+    "tf:map->base_link": -0.0
+   },
+   "dur": 3.543,
+   "epoch_resume": 1796849287.449
+  }
+ ],
+ "rate_bins": [
+  [
+   1.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 0,
+    "/odom": 0,
+    "/early_fusion/odom": 0,
+    "/car_state/odom": 0,
+    "/car_state/frenet/odom": 0,
+    "tf:map->base_link": 0
+   }
+  ],
+  [
+   2.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 5,
+    "/odom": 8,
+    "/early_fusion/odom": 12,
+    "/car_state/odom": 0,
+    "/car_state/frenet/odom": 0,
+    "tf:map->base_link": 33
+   }
+  ],
+  [
+   3.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 91,
+    "/car_state/frenet/odom": 91,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   4.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   5.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   6.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   7.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   8.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   9.2,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   10.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   11.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   12.2,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   13.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   14.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 14,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   15.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   16.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   17.2,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   18.3,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   19.3,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   20.3,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   21.3,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   24.8,
+   {
+    "/autodrive/roboracer_1/lidar": 6,
+    "/scan": 6,
+    "/odom": 6,
+    "/early_fusion/odom": 5,
+    "/car_state/odom": 29,
+    "/car_state/frenet/odom": 29,
+    "tf:map->base_link": 19
+   }
+  ],
+  [
+   25.8,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   26.8,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   27.8,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   28.8,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   29.8,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   30.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   31.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   32.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   33.9,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   34.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   35.9,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   36.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   37.9,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   38.9,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   39.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 79,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   41.0,
+   {
+    "/autodrive/roboracer_1/lidar": 17,
+    "/scan": 17,
+    "/odom": 17,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   42.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   43.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   44.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   45.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   46.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   47.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   48.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   49.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   50.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   51.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   52.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   53.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   54.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   55.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   56.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   60.1,
+   {
+    "/autodrive/roboracer_1/lidar": 17,
+    "/scan": 17,
+    "/odom": 17,
+    "/early_fusion/odom": 14,
+    "/car_state/odom": 76,
+    "/car_state/frenet/odom": 76,
+    "tf:map->base_link": 48
+   }
+  ],
+  [
+   61.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   62.1,
+   {
+    "/autodrive/roboracer_1/lidar": 17,
+    "/scan": 17,
+    "/odom": 17,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   63.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   64.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   65.2,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   66.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   67.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 14,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   68.2,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   69.2,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   70.3,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   71.3,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   72.3,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   73.3,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   74.3,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   75.3,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   76.3,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   77.4,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   78.4,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   79.4,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   80.4,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   81.4,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   82.4,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   83.4,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   84.5,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   85.5,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   86.5,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   87.5,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   88.5,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   89.5,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   90.5,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   91.5,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   95.9,
+   {
+    "/autodrive/roboracer_1/lidar": 15,
+    "/scan": 15,
+    "/odom": 15,
+    "/early_fusion/odom": 13,
+    "/car_state/odom": 67,
+    "/car_state/frenet/odom": 67,
+    "tf:map->base_link": 42
+   }
+  ],
+  [
+   96.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 17,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   97.9,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   98.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   99.9,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   100.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   101.9,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   102.9,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   104.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   105.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   106.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   107.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   108.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   109.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   110.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   111.0,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   112.0,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   113.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   114.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   115.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 16,
+    "/car_state/odom": 81,
+    "/car_state/frenet/odom": 81,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   116.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   117.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ],
+  [
+   118.1,
+   {
+    "/autodrive/roboracer_1/lidar": 19,
+    "/scan": 19,
+    "/odom": 19,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 82,
+    "/car_state/frenet/odom": 82,
+    "tf:map->base_link": 51
+   }
+  ],
+  [
+   119.1,
+   {
+    "/autodrive/roboracer_1/lidar": 18,
+    "/scan": 18,
+    "/odom": 18,
+    "/early_fusion/odom": 15,
+    "/car_state/odom": 80,
+    "/car_state/frenet/odom": 80,
+    "tf:map->base_link": 50
+   }
+  ]
+ ]
+}

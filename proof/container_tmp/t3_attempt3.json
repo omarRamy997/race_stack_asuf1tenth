@@ -1,0 +1,56 @@
+{
+ "attempt": 3,
+ "reason": "ABORT: |d|=26.635 m > 1.0 at s=24.06",
+ "passed": false,
+ "ot_sector6": {
+  "ot_flag": true,
+  "start": 150,
+  "end": 217
+ },
+ "param_sets": {
+  "spline_planner.evasion_dist=0.25": true,
+  "controller.blind_trailing_speed=0.8": true
+ },
+ "lap_length_m": 28.265187342205408,
+ "t_obstacle": 11.977899551391602,
+ "t_pass": null,
+ "state_sequence": [
+  [
+   6.67,
+   "StateType.GB_TRACK",
+   10.796
+  ]
+ ],
+ "blackouts": [],
+ "safety_stop": false,
+ "zero_cmds_published": 0,
+ "msg_counts": {
+  "/autodrive/roboracer_1/lidar": 198,
+  "/scan": 327,
+  "/odom": 331,
+  "/early_fusion/odom": 311,
+  "/car_state/odom": 1774,
+  "/car_state/frenet/odom": 1774,
+  "tf:map->base_link": 476
+ },
+ "max_abs_d": {
+  "d": -26.6347,
+  "t": 11.9792,
+  "s": 24.059
+ },
+ "final_d": -26.6347,
+ "final_s": 24.059,
+ "clearance": null,
+ "clearance_samples": 0,
+ "log_counts": {
+  "O_FREE_False": 0,
+  "TRACKBOUNDS": 0,
+  "watchdog": 0,
+  "rosout_collision": 0,
+  "opponent_collision_true": 0
+ },
+ "watchdog_lines": [],
+ "obstacle_inventory_by_s": {},
+ "tf_age_max": 0.201,
+ "n_car_samples": 1774
+}

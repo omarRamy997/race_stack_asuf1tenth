@@ -1,0 +1,32 @@
+[  1.11] SAMPLE None s=3.50 d=+0.02 vs=-0.00 cmd=n/a gap(obs.s_start-s)=n/a | obs none
+[  2.11] SAMPLE None s=3.50 d=+0.02 vs=-0.00 cmd=n/a gap(obs.s_start-s)=n/a | obs none
+[  2.23] STATE None -> StateType.TRAILING  s=3.50 d=+0.02 vs=-0.00 gap=n/a
+[  3.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  4.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  5.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  6.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  7.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  8.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  9.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 10.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 11.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 12.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 13.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 14.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 15.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 16.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 17.11] SAMPLE StateType.TRAILING s=3.50 d=+0.02 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 18.11] SAMPLE StateType.TRAILING s=3.53 d=+0.05 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 19.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 20.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 21.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 22.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 23.11] SAMPLE StateType.TRAILING s=3.53 d=+0.05 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 24.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 25.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 26.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 27.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 28.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 29.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 30.11] SAMPLE StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 cmd=0.00 gap(obs.s_start-s)=1.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+END state=StateType.TRAILING s=3.53 d=+0.04 vs=-0.00 final_gap=1.22 min_gap=1.21 min_lat_within_0.5m=n/a min_lat_within_obs_s_range=n/a track_L=28.17

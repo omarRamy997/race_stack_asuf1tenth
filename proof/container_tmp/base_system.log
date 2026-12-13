@@ -1,0 +1,91 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-09-20-40-44-458167-HOST-7703
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [joy_node-1]: process started with pid [7727]
+[INFO] [joy_teleop-2]: process started with pid [7728]
+[INFO] [ackermann_mux-3]: process started with pid [7729]
+[INFO] [static_transform_publisher-4]: process started with pid [7730]
+[INFO] [static_transform_publisher-5]: process started with pid [7731]
+[INFO] [autodrive_adapter-6]: process started with pid [7732]
+[INFO] [ekf_node-7]: process started with pid [7733]
+[INFO] [cartographer_node-8]: process started with pid [7734]
+[INFO] [cartographer_initial_pose_bridge-9]: process started with pid [7735]
+[INFO] [cartographer_occupancy_grid_node-10]: process started with pid [7736]
+[INFO] [map_server-11]: process started with pid [7737]
+[INFO] [lifecycle_manager-12]: process started with pid [7738]
+[INFO] [carstate_node-13]: process started with pid [7739]
+[INFO] [global_parameter_node-14]: process started with pid [7819]
+[INFO] [global_trajectory_publisher-15]: process started with pid [7823]
+[INFO] [sector_tuner-16]: process started with pid [7827]
+[INFO] [ot_interpolator-17]: process started with pid [7828]
+[INFO] [lap_analyser-18]: process started with pid [7830]
+[ackermann_mux-3] [INFO] [1796848844.722911738] [ackermann_mux]: Topic handler 'topics.joystick' subscribed to topic 'teleop': timeout = 0.200000s , priority = 100.
+[ackermann_mux-3] [INFO] [1796848844.725164438] [ackermann_mux]: Topic handler 'topics.navigation' subscribed to topic 'drive': timeout = 0.200000s , priority = 10.
+[static_transform_publisher-4] [WARN] [1796848844.707196393] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-4] [INFO] [1796848844.728930362] [static_baselink_to_laser]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.273300', '0.000000', '0.096000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_link' to 'laser'
+[static_transform_publisher-5] [WARN] [1796848844.707190595] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-5] [INFO] [1796848844.730843234] [static_baselink_to_imu]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.080000', '0.000000', '0.055000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'imu_link'
+[lifecycle_manager-12] [INFO] [1796848844.739622555] [lifecycle_manager]: Creating
+[lifecycle_manager-12] [INFO] [1796848844.746746100] [lifecycle_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[map_server-11] [INFO] [1796848844.762164765] [map_server]: 
+[map_server-11] 	map_server lifecycle node launched. 
+[map_server-11] 	Waiting on external lifecycle transitions to activate
+[map_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-11] [INFO] [1796848844.762277172] [map_server]: Creating
+[lifecycle_manager-12] [INFO] [1796848844.915574986] [lifecycle_manager]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-12] [INFO] [1796848844.915689106] [lifecycle_manager]: [34m[1mConfiguring map_server[0m[0m
+[map_server-11] [INFO] [1796848845.093942153] [map_server]: Configuring
+[map_server-11] [INFO] [1796848845.094018239] [map_io]: Loading yaml file: ~/ws/install/stack_master/share/stack_master/maps/iros_2026/iros_2026.yaml
+[map_server-11] [INFO] [1796848845.099566423] [map_io]: resolution: 0.05
+[map_server-11] [INFO] [1796848845.099590192] [map_io]: origin[0]: -4.402
+[map_server-11] [INFO] [1796848845.099593465] [map_io]: origin[1]: -7.10817
+[map_server-11] [INFO] [1796848845.099597604] [map_io]: origin[2]: 0
+[map_server-11] [INFO] [1796848845.099600408] [map_io]: free_thresh: 0.196
+[map_server-11] [INFO] [1796848845.099602969] [map_io]: occupied_thresh: 0.65
+[map_server-11] [INFO] [1796848845.099608262] [map_io]: mode: trinary
+[map_server-11] [INFO] [1796848845.099612004] [map_io]: negate: 0
+[map_server-11] [INFO] [1796848845.099900552] [map_io]: Loading image_file: ~/ws/install/stack_master/share/stack_master/maps/iros_2026/iros_2026.png
+[map_server-11] [INFO] [1796848845.137153362] [map_io]: Read map ~/ws/install/stack_master/share/stack_master/maps/iros_2026/iros_2026.png: 333 X 215 map @ 0.05 m/cell
+[lifecycle_manager-12] [INFO] [1796848845.154374903] [lifecycle_manager]: [34m[1mActivating map_server[0m[0m
+[map_server-11] [INFO] [1796848845.155025091] [map_server]: Activating
+[map_server-11] [INFO] [1796848845.155313196] [map_server]: Creating bond (map_server) to lifecycle manager.
+[cartographer_initial_pose_bridge-9] [INFO] [1796848845.237331270] [cartographer_initial_pose_bridge]: Cartographer Initial Pose Bridge active on topic '/initialpose'. Config: dir='~/ws/install/stack_master/share/stack_master/config/NUC2', base='f110_2d_loc.lua'
+[lifecycle_manager-12] [INFO] [1796848845.265759994] [lifecycle_manager]: Server map_server connected with bond.
+[lifecycle_manager-12] [INFO] [1796848845.265816341] [lifecycle_manager]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-12] [INFO] [1796848845.265824610] [lifecycle_manager]: [34m[1mCreating bond timer...[0m[0m
+[lap_analyser-18] [INFO] [1796848845.266267276] [lap_analyser]: Lap_analyser node started
+[autodrive_adapter-6] [INFO] [1796848845.294429069] [autodrive_adapter]: AutoDRIVE Adapter: KINEMATIC ODOM mode (submission compliant). Subscribed to encoders & steering. Wheelbase=0.324m, Radius=0.059m
+[global_trajectory_publisher-15] [INFO] [1796848845.322627262] [global_republisher]: Reading parameters from ~/ws/install/stack_master/share/stack_master/maps/iros_2026
+[autodrive_adapter-6] [INFO] [1796848845.326578433] [autodrive_adapter]: F1Tenth AutoDRIVE Adapter Node Initialized (use_kinematic_odom=True)
+[lap_analyser-18] [INFO] [1796848845.327430334] [lap_analyser]: LapAnalyser will be centered at 0.0, 0.0, 1.5
+[lap_analyser-18] [WARN] [1796848845.342692070] [lap_analyser]: ~/ws/data/lap_analyser
+[sector_tuner-16] [INFO] [1796848845.358420783] [sector_tuner]: Waiting for global waypoints...
+[ot_interpolator-17] [INFO] [1796848845.473763412] [ot_interpolator]: {'map_name': 'iros_2026', 'n_sectors': 9, 'yeet_factor': 1.25, 'spline_len': 30, 'ot_sector_begin': 0.5, 'Overtaking_sector0': {'start': 0, 'end': 27, 'ot_flag': False}, 'Overtaking_sector1': {'start': 28, 'end': 49, 'ot_flag': False}, 'Overtaking_sector2': {'start': 50, 'end': 78, 'ot_flag': False}, 'Overtaking_sector3': {'start': 79, 'end': 103, 'ot_flag': False}, 'Overtaking_sector4': {'start': 104, 'end': 135, 'ot_flag': False}, 'Overtaking_sector5': {'start': 136, 'end': 149, 'ot_flag': False}, 'Overtaking_sector6': {'start': 150, 'end': 217, 'ot_flag': True}, 'Overtaking_sector7': {'start': 218, 'end': 257, 'ot_flag': False}, 'Overtaking_sector8': {'start': 258, 'end': 283, 'ot_flag': False}, 'use_sim_time': False, 'start_type_description_service': True}
+[carstate_node-13] [INFO] [1796848845.553886988] [carstate_node]: Carstate node started
+[carstate_node-13] [INFO] [1796848845.565997619] [carstate_node]: Carstate Node waiting for Odometry messages and TF connection...
+[ot_interpolator-17] [INFO] [1796848845.579031103] [ot_interpolator]: Wating on first messages from global waypoints topics (og, scaled, and shortest path).
+[carstate_node-13] [INFO] [1796848846.132220878] [carstate_node]: Received Global Waypoints message and frenet converter initialized!
+[ot_interpolator-17] [INFO] [1796848846.579106882] [ot_interpolator]: All messages received at least once!
+[ot_interpolator-17] [INFO] [1796848846.580413191] [ot_interpolator]: [OT Interpolator] initialized FrenetConverter object
+[ot_interpolator-17] [INFO] [1796848846.580692343] [ot_interpolator]: Entering main loop!
+[ot_interpolator-17] 0it [00:00, ?it/s]283it [00:00, 7549.37it/s]
+[carstate_node-13] [INFO] [1796848848.486644140] [carstate_node]: Received Odometry message.
+[carstate_node-13] [INFO] [1796848848.991756002] [carstate_node]: Waiting for TF transform between 'map' and 'base_link'...
+[carstate_node-13] [INFO] [1796848848.992889363] [carstate_node]: All required messages and TF transforms received. Continuing...
+[autodrive_adapter-6] [INFO] [1796848854.379333226] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796848861.667322113] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796848861.667993281] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796848897.281335299] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796848897.282174277] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796848932.989994224] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796848932.990663195] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796848968.629686212] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796848968.630221053] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796848985.518506600] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[ekf_node-7] [ERROR] [1796850036.769701827] [ekf_filter_node]: Failed to meet update rate! Took 3.3446010379999999707seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[ekf_node-7] [ERROR] [1796864724.145865203] [ekf_filter_node]: Failed to meet update rate! Took 1525.7192075119999117seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.

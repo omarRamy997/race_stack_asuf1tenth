@@ -1,0 +1,10 @@
+Log file created at: 2026/12/09 20:16:14
+Running on machine: HOST
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+E20261209 20:16:14.922616  5562 map_builder_bridge.cpp:180] Requested submap 28 from trajectory 1 but it does not exist: maybe it has been trimmed.
+E20261209 20:16:14.929623  5562 map_builder_bridge.cpp:180] Requested submap 29 from trajectory 1 but it does not exist: maybe it has been trimmed.
+E20261209 20:16:14.930701  5562 map_builder_bridge.cpp:180] Requested submap 30 from trajectory 1 but it does not exist: maybe it has been trimmed.
+E20261209 20:16:14.931195  5562 map_builder_bridge.cpp:180] Requested submap 31 from trajectory 1 but it does not exist: maybe it has been trimmed.
+E20261209 20:16:14.932181  5562 map_builder_bridge.cpp:180] Requested submap 32 from trajectory 1 but it does not exist: maybe it has been trimmed.
+F20261209 20:17:51.380247  5680 map_by_time.h:43] Check failed: data.time > std::prev(trajectory.end())->first (639324442680111603 vs. 639324442680111603) 

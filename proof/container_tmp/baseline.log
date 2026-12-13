@@ -1,0 +1,30 @@
+baseline monitor up, epoch_t0=1796849191.539, running 120 s
+[  24.78] FREEZE: bridge lidar last msg t=21.64 (epoch 1796849213.179)
+[  60.13] FREEZE: bridge lidar last msg t=56.99 (epoch 1796849248.527)
+[  95.89] FREEZE: bridge lidar last msg t=92.34 (epoch 1796849283.877)
+{
+ "n_freezes_bridge_lidar": 3,
+ "freeze_starts_t": [
+  21.639,
+  56.988,
+  92.337
+ ],
+ "freeze_intervals": [
+  35.35,
+  35.35
+ ],
+ "freeze_durations": [
+  3.171,
+  3.162,
+  3.573
+ ],
+ "msg_counts": {
+  "/autodrive/roboracer_1/lidar": 2009,
+  "/scan": 1976,
+  "/odom": 1976,
+  "/early_fusion/odom": 1634,
+  "/car_state/odom": 8670,
+  "/car_state/frenet/odom": 8670,
+  "tf:map->base_link": 5448
+ }
+}

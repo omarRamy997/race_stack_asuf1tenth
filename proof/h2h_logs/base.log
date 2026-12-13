@@ -1,0 +1,238 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-08-15-29-27-104865-HOST-10982
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [joy_node-1]: process started with pid [10985]
+[INFO] [joy_teleop-2]: process started with pid [10986]
+[INFO] [ackermann_mux-3]: process started with pid [10987]
+[INFO] [static_transform_publisher-4]: process started with pid [10988]
+[INFO] [static_transform_publisher-5]: process started with pid [10989]
+[INFO] [autodrive_adapter-6]: process started with pid [10990]
+[INFO] [ekf_node-7]: process started with pid [10991]
+[INFO] [cartographer_node-8]: process started with pid [10992]
+[INFO] [cartographer_initial_pose_bridge-9]: process started with pid [10993]
+[INFO] [cartographer_occupancy_grid_node-10]: process started with pid [10994]
+[INFO] [map_server-11]: process started with pid [10995]
+[INFO] [lifecycle_manager-12]: process started with pid [10996]
+[INFO] [carstate_node-13]: process started with pid [10997]
+[INFO] [global_parameter_node-14]: process started with pid [11021]
+[INFO] [global_trajectory_publisher-15]: process started with pid [11024]
+[INFO] [sector_tuner-16]: process started with pid [11027]
+[INFO] [ot_interpolator-17]: process started with pid [11030]
+[INFO] [lap_analyser-18]: process started with pid [11032]
+[static_transform_publisher-4] [WARN] [1796743767.726406156] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-5] [WARN] [1796743767.733504102] []: Old-style arguments are deprecated; see --help for new-style arguments
+[ackermann_mux-3] [INFO] [1796743767.782129905] [ackermann_mux]: Topic handler 'topics.joystick' subscribed to topic 'teleop': timeout = 0.200000s , priority = 100.
+[ackermann_mux-3] [INFO] [1796743767.789195127] [ackermann_mux]: Topic handler 'topics.navigation' subscribed to topic 'drive': timeout = 0.200000s , priority = 10.
+[static_transform_publisher-4] [INFO] [1796743767.789579490] [static_baselink_to_laser]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.273300', '0.000000', '0.096000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_link' to 'laser'
+[static_transform_publisher-5] [INFO] [1796743767.804438821] [static_baselink_to_imu]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.080000', '0.000000', '0.055000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'imu_link'
+[lifecycle_manager-12] [INFO] [1796743767.807200869] [lifecycle_manager]: Creating
+[lifecycle_manager-12] [INFO] [1796743767.819545910] [lifecycle_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[map_server-11] [INFO] [1796743767.843218066] [map_server]: 
+[map_server-11] 	map_server lifecycle node launched. 
+[map_server-11] 	Waiting on external lifecycle transitions to activate
+[map_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-11] [INFO] [1796743767.844568254] [map_server]: Creating
+[lifecycle_manager-12] [INFO] [1796743767.951373371] [lifecycle_manager]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-12] [INFO] [1796743767.951498945] [lifecycle_manager]: [34m[1mConfiguring map_server[0m[0m
+[map_server-11] [INFO] [1796743768.126871979] [map_server]: Configuring
+[map_server-11] [INFO] [1796743768.127035878] [map_io]: Loading yaml file: ~/ws/install/stack_master/share/stack_master/maps/iros_2026/iros_2026.yaml
+[map_server-11] [INFO] [1796743768.127486725] [map_io]: resolution: 0.05
+[map_server-11] [INFO] [1796743768.127509777] [map_io]: origin[0]: -4.402
+[map_server-11] [INFO] [1796743768.127517473] [map_io]: origin[1]: -7.10817
+[map_server-11] [INFO] [1796743768.127526060] [map_io]: origin[2]: 0
+[map_server-11] [INFO] [1796743768.127533444] [map_io]: free_thresh: 0.196
+[map_server-11] [INFO] [1796743768.127540296] [map_io]: occupied_thresh: 0.65
+[map_server-11] [INFO] [1796743768.127549544] [map_io]: mode: trinary
+[map_server-11] [INFO] [1796743768.127557488] [map_io]: negate: 0
+[map_server-11] [INFO] [1796743768.127890687] [map_io]: Loading image_file: ~/ws/install/stack_master/share/stack_master/maps/iros_2026/iros_2026.png
+[map_server-11] [INFO] [1796743768.161912136] [map_io]: Read map ~/ws/install/stack_master/share/stack_master/maps/iros_2026/iros_2026.png: 333 X 215 map @ 0.05 m/cell
+[lifecycle_manager-12] [INFO] [1796743768.197535290] [lifecycle_manager]: [34m[1mActivating map_server[0m[0m
+[map_server-11] [INFO] [1796743768.198307157] [map_server]: Activating
+[map_server-11] [INFO] [1796743768.198654976] [map_server]: Creating bond (map_server) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1796743768.310524481] [lifecycle_manager]: Server map_server connected with bond.
+[lifecycle_manager-12] [INFO] [1796743768.310615293] [lifecycle_manager]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-12] [INFO] [1796743768.310630382] [lifecycle_manager]: [34m[1mCreating bond timer...[0m[0m
+[cartographer_initial_pose_bridge-9] [INFO] [1796743768.955312218] [cartographer_initial_pose_bridge]: Cartographer Initial Pose Bridge active on topic '/initialpose'. Config: dir='~/ws/install/stack_master/share/stack_master/config/NUC2', base='f110_2d_loc.lua'
+[lap_analyser-18] [INFO] [1796743769.012574061] [lap_analyser]: Lap_analyser node started
+[autodrive_adapter-6] [INFO] [1796743769.123429643] [autodrive_adapter]: AutoDRIVE Adapter: KINEMATIC ODOM mode (submission compliant). Subscribed to encoders & steering. Wheelbase=0.324m, Radius=0.059m
+[global_trajectory_publisher-15] [INFO] [1796743769.125159419] [global_republisher]: Reading parameters from ~/ws/install/stack_master/share/stack_master/maps/iros_2026
+[lap_analyser-18] [INFO] [1796743769.125863845] [lap_analyser]: LapAnalyser will be centered at 0.0, 0.0, 1.5
+[sector_tuner-16] [INFO] [1796743769.140164712] [sector_tuner]: Waiting for global waypoints...
+[autodrive_adapter-6] [INFO] [1796743769.151919520] [autodrive_adapter]: F1Tenth AutoDRIVE Adapter Node Initialized (use_kinematic_odom=True)
+[lap_analyser-18] [WARN] [1796743769.152711491] [lap_analyser]: ~/ws/data/lap_analyser
+[ot_interpolator-17] [INFO] [1796743769.431058364] [ot_interpolator]: {'map_name': 'iros_2026', 'n_sectors': 1, 'yeet_factor': 1.25, 'spline_len': 30, 'ot_sector_begin': 0.5, 'Overtaking_sector0': {'start': 0, 'end': 283, 'ot_flag': False}, 'use_sim_time': False, 'start_type_description_service': True}
+[ot_interpolator-17] [INFO] [1796743769.696802040] [ot_interpolator]: Wating on first messages from global waypoints topics (og, scaled, and shortest path).
+[carstate_node-13] [INFO] [1796743769.766565063] [carstate_node]: Carstate node started
+[carstate_node-13] [INFO] [1796743769.793007358] [carstate_node]: Carstate Node waiting for Odometry messages and TF connection...
+[carstate_node-13] [INFO] [1796743771.613546295] [carstate_node]: Received Odometry message.
+[carstate_node-13] [INFO] [1796743772.518542113] [carstate_node]: Received Global Waypoints message and frenet converter initialized!
+[carstate_node-13] [INFO] [1796743772.519536492] [carstate_node]: All required messages and TF transforms received. Continuing...
+[ot_interpolator-17] [INFO] [1796743772.696938023] [ot_interpolator]: All messages received at least once!
+[ot_interpolator-17] [INFO] [1796743772.700272377] [ot_interpolator]: [OT Interpolator] initialized FrenetConverter object
+[ot_interpolator-17] [INFO] [1796743772.700985237] [ot_interpolator]: Entering main loop!
+[ot_interpolator-17] 0it [00:00, ?it/s]283it [00:00, 1381825.42it/s]
+[autodrive_adapter-6] [INFO] [1796743838.643646751] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796743847.464844085] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796743847.465923472] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796743850.098626957] [lap_analyser]: LapAnalyser: started first lap
+[autodrive_adapter-6] [WARN] [1796743881.874649099] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796743881.876152991] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796743927.535816514] [lap_analyser]: LapAnalyser: completed lap #1 in 77.4376652
+[autodrive_adapter-6] [WARN] [1796743931.959580485] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796743931.960675611] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796743966.085345104] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796743966.086629360] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796744001.051966652] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744001.053290903] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744011.162953214] [lap_analyser]: LapAnalyser: completed lap #2 in 83.624172025
+[autodrive_adapter-6] [WARN] [1796744035.116608964] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744035.117639179] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796744069.647924143] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744069.648900377] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744087.261903794] [lap_analyser]: LapAnalyser: completed lap #3 in 76.095706499
+[autodrive_adapter-6] [WARN] [1796744105.153469089] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744105.154905801] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796744154.576978572] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744154.578257053] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744156.486075160] [lap_analyser]: LapAnalyser: completed lap #4 in 69.221767537
+[autodrive_adapter-6] [WARN] [1796744189.816133538] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744189.817798596] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744252.461296845] [lap_analyser]: LapAnalyser: completed lap #5 in 95.973235295
+[autodrive_adapter-6] [WARN] [1796744279.818805959] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744279.820384131] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744318.660780397] [lap_analyser]: LapAnalyser: completed lap #6 in 66.197599686
+[autodrive_adapter-6] [WARN] [1796744330.589183062] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744330.592256532] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744393.761854530] [lap_analyser]: LapAnalyser: completed lap #7 in 75.09896343
+[lap_analyser-18] [INFO] [1796744433.699533319] [lap_analyser]: LapAnalyser: completed lap #8 in 39.935133534
+[lap_analyser-18] [INFO] [1796744486.111761211] [lap_analyser]: LapAnalyser: completed lap #9 in 52.409886583
+[lap_analyser-18] [INFO] [1796744540.724549325] [lap_analyser]: LapAnalyser: completed lap #10 in 54.61063467
+[lap_analyser-18] [WARN] [1796744540.727515209] [lap_analyser]: Lap time over the past 10 laps: Mean: 69.0605, Std: 15.6047
+[lap_analyser-18] [WARN] [1796744540.728960410] [lap_analyser]: Avg Lat Error over the past 10 laps: Mean: 2.5124, Std: 2.0709
+[lap_analyser-18] [WARN] [1796744540.730363741] [lap_analyser]: Max Lat Error over the past 10 laps: Mean: 7.7843, Std: 5.6944
+[autodrive_adapter-6] [WARN] [1796744550.711809485] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744550.713755355] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744643.286437152] [lap_analyser]: LapAnalyser: completed lap #11 in 102.559848413
+[lap_analyser-18] [INFO] [1796744645.487965504] [lap_analyser]: LapAnalyser: completed lap #12 in 2.199547027
+[autodrive_adapter-6] [WARN] [1796744652.516406973] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744652.518161350] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744678.848960400] [lap_analyser]: LapAnalyser: completed lap #13 in 33.358627302
+[lap_analyser-18] [INFO] [1796744679.360956082] [lap_analyser]: LapAnalyser: completed lap #14 in 0.510076173
+[lap_analyser-18] [INFO] [1796744681.749223267] [lap_analyser]: LapAnalyser: completed lap #15 in 2.386767174
+[lap_analyser-18] [INFO] [1796744682.098629103] [lap_analyser]: LapAnalyser: completed lap #16 in 0.347998577
+[autodrive_adapter-6] [WARN] [1796744686.874311273] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744686.875935327] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796744692.186563955] [lap_analyser]: LapAnalyser: completed lap #17 in 10.086424688
+[lap_analyser-18] [INFO] [1796744695.523904689] [lap_analyser]: LapAnalyser: completed lap #18 in 3.335632108
+[lap_analyser-18] [INFO] [1796744702.811771794] [lap_analyser]: LapAnalyser: completed lap #19 in 7.285967166
+[autodrive_adapter-6] [WARN] [1796744721.386387402] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744721.391154173] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796744731.658354917] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744731.813289334] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796744800.045781776] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796744800.049315204] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796748331.855904027] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796748331.857082602] [autodrive_adapter]: Drive commands received. Control active.
+[lap_analyser-18] [INFO] [1796748331.867218371] [lap_analyser]: LapAnalyser: completed lap #20 in 3629.05354827
+[lap_analyser-18] [WARN] [1796748331.876135290] [lap_analyser]: Lap time over the past 10 laps: Mean: 379.1124, Std: 1083.7239
+[lap_analyser-18] [WARN] [1796748331.877457577] [lap_analyser]: Avg Lat Error over the past 10 laps: Mean: 2.8467, Std: 2.5482
+[lap_analyser-18] [WARN] [1796748331.878663433] [lap_analyser]: Max Lat Error over the past 10 laps: Mean: 5.3365, Std: 5.3376
+[lap_analyser-18] [INFO] [1796748334.221975619] [lap_analyser]: LapAnalyser: completed lap #21 in 2.347446164
+[autodrive_adapter-6] [WARN] [1796816855.958721949] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796816855.960066859] [autodrive_adapter]: Drive commands received. Control active.
+[cartographer_node-8] terminate called after throwing an instance of 'std::length_error'
+[cartographer_node-8]   what():  cannot create std::vector larger than max_size()
+[ERROR] [cartographer_node-8]: process has died [pid 10992, exit code -6, cmd '/opt/ros/jazzy/lib/cartographer_ros/cartographer_node -configuration_directory ~/ws/install/stack_master/share/stack_master/config/NUC2 -configuration_basename f110_2d_loc.lua -load_state_filename ~/ws/install/stack_master/share/stack_master/maps/iros_2026/iros_2026.pbstream --minloglevel 2 --ros-args -r __node:=cartographer_node --params-file /tmp/launch_params_5iugxos0 -r odom:=early_fusion/odom'].
+[autodrive_adapter-6] [WARN] [1796817143.618014038] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817143.619648968] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817177.953926700] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817177.954927282] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817212.747501556] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817212.748513207] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817247.825737200] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817247.826756741] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817282.318350795] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817282.320994862] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817317.153832131] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817317.154915257] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817351.714104998] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817351.715228652] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817386.412294462] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817386.413546233] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817420.878272601] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817420.879339439] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817455.550957144] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817455.552172901] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817490.171383827] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817490.172586969] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817525.338361955] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817525.339614416] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817560.292517019] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817560.293668027] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817594.429181712] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817594.433677685] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817629.021793370] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817629.023049802] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817663.494948741] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817663.496089095] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817698.109005038] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817698.110457896] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817732.869480304] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817732.870616657] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817767.158318535] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817767.165146004] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817801.500099607] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817801.500951603] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817836.059135046] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817836.060696745] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817888.564760773] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817888.566246425] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817923.175425528] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817923.176388248] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817958.004167256] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817958.005140803] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796817993.253142939] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796817993.256156644] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818028.172249368] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818028.180723196] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818063.192533382] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818063.199429619] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818098.411238939] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818098.412185888] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818133.449450740] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818133.450497808] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818168.196380613] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818168.211793175] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818203.073697963] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818203.077413020] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818238.392972625] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818238.396313467] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818273.824464671] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818273.828797372] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818309.439565507] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818309.440788528] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818345.667287322] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818345.672719086] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818415.174060743] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818415.175195372] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818450.186734086] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818450.187644127] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818484.900712727] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818484.901729731] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818520.006049655] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818520.007080213] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818590.396857310] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818590.397988563] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818626.073910237] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818626.075606308] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818661.364251234] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818661.367012427] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796818731.345074840] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796818731.346351749] [autodrive_adapter]: Drive commands received. Control active.
+[autodrive_adapter-6] [WARN] [1796819875.235655939] [autodrive_adapter]: Watchdog timeout: Lost connection to drive commands. Halting vehicle!
+[autodrive_adapter-6] [INFO] [1796819875.237292373] [autodrive_adapter]: Drive commands received. Control active.

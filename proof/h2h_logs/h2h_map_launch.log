@@ -1,0 +1,205 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-08-15-16-34-517186-HOST-9241
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller-1]: process started with pid [9263]
+[INFO] [state_machine-2]: process started with pid [9264]
+[INFO] [spline_planner-3]: process started with pid [9265]
+[INFO] [detect-4]: process started with pid [9266]
+[INFO] [tracking-5]: process started with pid [9267]
+[state_machine-2] [INFO] [1796742996.342581018] [state_machine]: Waiting for global waypoints message
+[spline_planner-3] [INFO] [1796742996.781916272] [spline_planner]: Carstate Node waiting for Odometry messages...
+[state_machine-2] [INFO] [1796742996.880844342] [state_machine]: Waiting for global waypoints message
+[detect-4] [INFO] [1796742996.915439543] [detect]: Measuring: False
+[detect-4] [INFO] [1796742996.916602408] [detect]: From Bag: False
+[controller-1] [INFO] [1796742996.980230973] [controller]: Using NUC2_hangar_pacejka
+[controller-1] [INFO] [1796742997.070023962] [controller]: Initializing MAP  controller
+[controller-1] [INFO] [1796742997.125459270] [controller]: Controller Manager waiting for messages...
+[spline_planner-3] [INFO] [1796742997.528968388] [spline_planner]: Received Global Waypoints message.
+[controller-1] [INFO] [1796742997.529483155] [controller]: Received track length
+[state_machine-2] [INFO] [1796742997.534204878] [state_machine]: Waiting for scaled global waypoints message
+[detect-4] [INFO] [1796742997.538363103] [detect]: [Opponent Detection]: initialized FrenetConverter object
+[detect-4] [INFO] [1796742997.539222583] [detect]: [Opponent Detection]: received global path
+[detect-4] [WARN] [1796742997.641784093] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[spline_planner-3] [INFO] [1796742997.674097498] [spline_planner]: Received Scaled Global Waypoints message.
+[state_machine-2] [INFO] [1796742997.683600838] [state_machine]: Waiting for car state frenet message
+[detect-4] [WARN] [1796742997.707836394] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742997.783366738] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742997.851086338] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742997.915569956] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742998.010153609] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742998.076615667] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742998.143549129] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742998.210947722] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742998.276289426] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742998.356980004] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742998.422098133] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[spline_planner-3] [INFO] [1796742998.426124698] [spline_planner]: Received State message.
+[spline_planner-3] [INFO] [1796742998.427539421] [spline_planner]: All required messages received. Continuing...
+[state_machine-2] [INFO] [1796742998.433647183] [state_machine]: Waiting for car state pose message
+[controller-1] [INFO] [1796742998.458403507] [controller]: Received car state messages
+[detect-4] [WARN] [1796742998.575292055] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[state_machine-2] [INFO] [1796742998.585120853] [state_machine]: Got 1 sectors
+[state_machine-2] [INFO] [1796742998.586101192] [state_machine]: Getting OT params: ['Overtaking_sector0.start', 'Overtaking_sector0.end', 'Overtaking_sector0.ot_flag']
+[state_machine-2] [INFO] [1796742998.589597952] [state_machine]: OT sectors obtained: [{'start': 0, 'end': 283, 'ot_flag': False}]
+[controller-1] [INFO] [1796742998.608805324] [controller]: Received waypoint array
+[controller-1] [INFO] [1796742998.609603517] [controller]: All required messages received. Continuing...
+[controller-1] [INFO] [1796742998.658159792] [controller]: Controller ready
+[controller-1] [INFO] [1796742998.662435459] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.667191468] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.670469865] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.674177395] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.677293544] [controller]: Updated parameters
+[detect-4] [WARN] [1796742998.679821127] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[controller-1] [INFO] [1796742998.682531997] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.689510470] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.692365764] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.694290344] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.696083784] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.698198685] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.701827716] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.705193850] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.707483151] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.712254598] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.715498990] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.717533749] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.719289468] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.721273741] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.723407777] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.726951595] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.729582383] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.731333123] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.735317208] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.738373523] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.740680530] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.742921317] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.745603052] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.748815013] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.752807003] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.757169525] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.760687857] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.763433673] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.765840587] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.767787429] [controller]: Updated parameters
+[controller-1] [INFO] [1796742998.770315413] [controller]: Updated parameters
+[detect-4] [WARN] [1796742998.882475217] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742998.969183797] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742999.066634235] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742999.166772221] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742999.309650512] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742999.407370602] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742999.489504928] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742999.587360956] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[detect-4] [WARN] [1796742999.704730387] [detect]: Could not transform between 'map' and 'laser' (tried scan time and latest): "map" passed to lookupTransform argument target_frame does not exist. 
+[tracking-5] Traceback (most recent call last):
+[tracking-5]   File "~/ws/install/perception/lib/perception/tracking", line 33, in <module>
+[tracking-5]     sys.exit(load_entry_point('perception', 'console_scripts', 'tracking')())
+[tracking-5]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "~/ws/build/perception/perception/tracking.py", line 1114, in main
+[tracking-5]     rclpy.spin(tracker)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[tracking-5]     executor.spin_once()
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[tracking-5]     self._spin_once_impl(timeout_sec)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[tracking-5]     handler, entity, node = self.wait_for_ready_callbacks(
+[tracking-5]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[tracking-5]     return next(self._cb_iter)
+[tracking-5]            ^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[tracking-5]     wait_set.wait(timeout_nsec)
+[tracking-5] KeyboardInterrupt
+[ERROR] [tracking-5]: process has died [pid 9267, exit code -2, cmd '~/ws/install/perception/lib/perception/tracking --ros-args --log-level warn --ros-args -r __node:=tracking --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].
+[controller-1] [INFO] [1796743023.313731164] [controller]: Updated parameters
+[spline_planner-3] [INFO] [1796743097.251324258] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.25 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[state_machine-2] [INFO] [1796743101.304143804] [state_machine]: OT flag changed: Overtaking_sector0.ot_flag True
+[spline_planner-3] [INFO] [1796743173.612808425] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.1 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[state_machine-2] [INFO] [1796743177.508727906] [state_machine]: OT flag changed: Overtaking_sector0.ot_flag False
+[controller-1] [INFO] [1796743179.687014272] [controller]: Updated parameters
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [detect-4]: sending signal 'SIGINT' to process[detect-4]
+[INFO] [spline_planner-3]: sending signal 'SIGINT' to process[spline_planner-3]
+[INFO] [state_machine-2]: sending signal 'SIGINT' to process[state_machine-2]
+[INFO] [controller-1]: sending signal 'SIGINT' to process[controller-1]
+[spline_planner-3] Traceback (most recent call last):
+[spline_planner-3]   File "~/ws/install/spline_planner/lib/spline_planner/spline_planner", line 33, in <module>
+[spline_planner-3]     sys.exit(load_entry_point('spline-planner', 'console_scripts', 'spline_planner')())
+[spline_planner-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "~/ws/build/spline_planner/spline_planner/spline_planner.py", line 643, in main
+[state_machine-2] Traceback (most recent call last):
+[state_machine-2]   File "~/ws/install/state_machine/lib/state_machine/state_machine", line 33, in <module>
+[state_machine-2]     sys.exit(load_entry_point('state-machine', 'console_scripts', 'state_machine')())
+[state_machine-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "~/ws/build/state_machine/state_machine/state_machine.py", line 571, in main
+[state_machine-2]     rclpy.spin(state_machine)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[state_machine-2]     executor.spin_once()
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[spline_planner-3]     rclpy.spin(spline_planner)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[spline_planner-3]     executor.spin_once()
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[spline_planner-3]     self._spin_once_impl(timeout_sec)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[state_machine-2]     self._spin_once_impl(timeout_sec)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[spline_planner-3]     handler, entity, node = self.wait_for_ready_callbacks(
+[spline_planner-3]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[state_machine-2]     handler, entity, node = self.wait_for_ready_callbacks(
+[state_machine-2]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[controller-1] Traceback (most recent call last):
+[controller-1]   File "~/ws/install/controller/lib/controller/controller", line 33, in <module>
+[spline_planner-3]     return next(self._cb_iter)
+[spline_planner-3]            ^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[spline_planner-3]     wait_set.wait(timeout_nsec)
+[spline_planner-3] KeyboardInterrupt
+[state_machine-2]     return next(self._cb_iter)
+[state_machine-2]            ^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[state_machine-2]     wait_set.wait(timeout_nsec)
+[state_machine-2] KeyboardInterrupt
+[controller-1]     sys.exit(load_entry_point('controller', 'console_scripts', 'controller')())
+[controller-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "~/ws/build/controller/controller/controller_manager.py", line 745, in main
+[controller-1]     rclpy.spin(node)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[controller-1]     executor.spin_once()
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[controller-1]     self._spin_once_impl(timeout_sec)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[controller-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[controller-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[controller-1]     return next(self._cb_iter)
+[controller-1]            ^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[controller-1]     wait_set.wait(timeout_nsec)
+[controller-1] KeyboardInterrupt
+[detect-4] [INFO] [1796743188.923137538] [detect]: KeyboardInterrupt
+[detect-4] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[detect-4] Traceback (most recent call last):
+[detect-4]   File "~/ws/install/perception/lib/perception/detect", line 33, in <module>
+[detect-4]     sys.exit(load_entry_point('perception', 'console_scripts', 'detect')())
+[detect-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detect-4]   File "~/ws/build/perception/perception/detect.py", line 700, in main
+[detect-4]     rclpy.shutdown()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[detect-4]     _shutdown(context=context)
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[detect-4]     context.shutdown()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[detect-4]     self.__context.shutdown()
+[detect-4] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[detect-4] The following exception was never retrieved: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[ERROR] [state_machine-2]: process has died [pid 9264, exit code -2, cmd '~/ws/install/state_machine/lib/state_machine/state_machine --ros-args -r __node:=state_machine --params-file ~/ws/install/stack_master/share/stack_master/config/state_machine_params.yaml --params-file /tmp/launch_params_rwwj3mst'].
+[ERROR] [spline_planner-3]: process has died [pid 9265, exit code -2, cmd '~/ws/install/spline_planner/lib/spline_planner/spline_planner --ros-args -r __node:=spline_planner'].
+[ERROR] [controller-1]: process has died [pid 9263, exit code -2, cmd '~/ws/install/controller/lib/controller/controller --ros-args -r __node:=controller --params-file /tmp/launch_params_ly23dc0j --params-file /tmp/launch_params_jzoj6izn'].
+[ERROR] [detect-4]: process has died [pid 9266, exit code 1, cmd '~/ws/install/perception/lib/perception/detect --ros-args --log-level info --ros-args -r __node:=detect --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].

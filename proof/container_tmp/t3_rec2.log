@@ -1,0 +1,35 @@
+[   0.02] attempt 2: recorder v2 up
+[   6.67] STATE StateType.TRAILING (s=10.76)
+[   8.37] evasion_dist=0.25 -> True
+[  10.07] blind_trailing_speed=0.8 -> True
+[  10.17] Overtaking_sector6 = {'ot_flag': True, 'start': 150, 'end': 217}
+[  20.92] BLACKOUT on /autodrive/roboracer_1/lidar (last msg t=17.47). stopped first: /autodrive/roboracer_1/lidar | ages {'/autodrive/roboracer_1/lidar': 3.447, '/odom': 3.447, '/scan': 3.446, '/early_fusion/odom': 3.427, '/car_state/frenet/odom': 3.409, 'tf:map->base_link': 3.401, '/car_state/odom': 3.397}
+[  20.92] BLACKOUT on /scan (last msg t=17.47). stopped first: /autodrive/roboracer_1/lidar | ages {'/autodrive/roboracer_1/lidar': 3.447, '/odom': 3.447, '/scan': 3.446, '/early_fusion/odom': 3.427, '/car_state/frenet/odom': 3.409, 'tf:map->base_link': 3.401, '/car_state/odom': 3.397}
+[  20.92] BLACKOUT on /odom (last msg t=17.47). stopped first: /autodrive/roboracer_1/lidar | ages {'/autodrive/roboracer_1/lidar': 3.447, '/odom': 3.447, '/scan': 3.446, '/early_fusion/odom': 3.427, '/car_state/frenet/odom': 3.409, 'tf:map->base_link': 3.401, '/car_state/odom': 3.397}
+[  20.92] BLACKOUT on /early_fusion/odom (last msg t=17.49). stopped first: /autodrive/roboracer_1/lidar | ages {'/autodrive/roboracer_1/lidar': 3.447, '/odom': 3.447, '/scan': 3.446, '/early_fusion/odom': 3.427, '/car_state/frenet/odom': 3.409, 'tf:map->base_link': 3.401, '/car_state/odom': 3.397}
+[  20.92] BLACKOUT on /car_state/odom (last msg t=17.52). stopped first: /autodrive/roboracer_1/lidar | ages {'/autodrive/roboracer_1/lidar': 3.447, '/odom': 3.447, '/scan': 3.446, '/early_fusion/odom': 3.427, '/car_state/frenet/odom': 3.409, 'tf:map->base_link': 3.401, '/car_state/odom': 3.397}
+[  20.92] BLACKOUT on /car_state/frenet/odom (last msg t=17.51). stopped first: /autodrive/roboracer_1/lidar | ages {'/autodrive/roboracer_1/lidar': 3.447, '/odom': 3.447, '/scan': 3.446, '/early_fusion/odom': 3.427, '/car_state/frenet/odom': 3.409, 'tf:map->base_link': 3.401, '/car_state/odom': 3.397}
+[  20.92] BLACKOUT on tf:map->base_link (last msg t=17.52). stopped first: /autodrive/roboracer_1/lidar | ages {'/autodrive/roboracer_1/lidar': 3.447, '/odom': 3.447, '/scan': 3.446, '/early_fusion/odom': 3.427, '/car_state/frenet/odom': 3.409, 'tf:map->base_link': 3.401, '/car_state/odom': 3.397}
+[  20.92] SAFETY STOP: /car_state/frenet/odom stale by 3.41 s -> zero speed
+[  23.94] FINISH: SAFETY STOP: frenet odom stale > 0.5 s; braked, attempt aborted
+{
+ "attempt": 2,
+ "reason": "SAFETY STOP: frenet odom stale > 0.5 s; braked, attempt aborted",
+ "passed": false,
+ "clearance": null,
+ "max_abs_d": null,
+ "log_counts": {
+  "O_FREE_False": 0,
+  "TRACKBOUNDS": 0,
+  "watchdog": 1,
+  "rosout_collision": 0,
+  "opponent_collision_true": 0
+ },
+ "state_sequence": [
+  [
+   6.67,
+   "StateType.TRAILING",
+   10.76
+  ]
+ ]
+}

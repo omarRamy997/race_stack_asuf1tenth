@@ -1,0 +1,5 @@
+Log file created at: 2026/12/09 20:17:51
+Running on machine: HOST
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+F20261209 20:17:51.380247  5680 map_by_time.h:43] Check failed: data.time > std::prev(trajectory.end())->first (639324442680111603 vs. 639324442680111603) 

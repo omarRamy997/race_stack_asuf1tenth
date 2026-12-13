@@ -1,0 +1,285 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-09-20-05-38-852827-HOST-1799
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller-1]: process started with pid [1823]
+[INFO] [state_machine-2]: process started with pid [1824]
+[INFO] [spline_planner-3]: process started with pid [1825]
+[INFO] [detect-4]: process started with pid [1826]
+[INFO] [tracking-5]: process started with pid [1827]
+[state_machine-2] [INFO] [1796846739.627544442] [state_machine]: Waiting for global waypoints message
+[spline_planner-3] [INFO] [1796846739.782490146] [spline_planner]: Carstate Node waiting for Odometry messages...
+[state_machine-2] [INFO] [1796846739.818940463] [state_machine]: Waiting for scaled global waypoints message
+[detect-4] [INFO] [1796846739.850738115] [detect]: Measuring: False
+[detect-4] [INFO] [1796846739.851088435] [detect]: From Bag: False
+[state_machine-2] [INFO] [1796846740.611874971] [state_machine]: Waiting for scaled global waypoints message
+[controller-1] [INFO] [1796846740.791062473] [controller]: service not available, waiting again...
+[spline_planner-3] [INFO] [1796846741.030628170] [spline_planner]: Received Scaled Global Waypoints message.
+[state_machine-2] [INFO] [1796846741.035394040] [state_machine]: Waiting for car state frenet message
+[state_machine-2] [INFO] [1796846741.045498162] [state_machine]: Waiting for car state pose message
+[controller-1] [INFO] [1796846741.110719686] [controller]: Using NUC2_hangar_pacejka
+[state_machine-2] [INFO] [1796846741.110758146] [state_machine]: Got 9 sectors
+[state_machine-2] [INFO] [1796846741.111570991] [state_machine]: Getting OT params: ['Overtaking_sector0.start', 'Overtaking_sector1.start', 'Overtaking_sector2.start', 'Overtaking_sector3.start', 'Overtaking_sector4.start', 'Overtaking_sector5.start', 'Overtaking_sector6.start', 'Overtaking_sector7.start', 'Overtaking_sector8.start', 'Overtaking_sector0.end', 'Overtaking_sector1.end', 'Overtaking_sector2.end', 'Overtaking_sector3.end', 'Overtaking_sector4.end', 'Overtaking_sector5.end', 'Overtaking_sector6.end', 'Overtaking_sector7.end', 'Overtaking_sector8.end', 'Overtaking_sector0.ot_flag', 'Overtaking_sector1.ot_flag', 'Overtaking_sector2.ot_flag', 'Overtaking_sector3.ot_flag', 'Overtaking_sector4.ot_flag', 'Overtaking_sector5.ot_flag', 'Overtaking_sector6.ot_flag', 'Overtaking_sector7.ot_flag', 'Overtaking_sector8.ot_flag']
+[spline_planner-3] [INFO] [1796846741.112156985] [spline_planner]: Received Global Waypoints message.
+[state_machine-2] [INFO] [1796846741.114333122] [state_machine]: OT sectors obtained: [{'start': 0, 'end': 27, 'ot_flag': False}, {'start': 28, 'end': 49, 'ot_flag': False}, {'start': 50, 'end': 78, 'ot_flag': False}, {'start': 79, 'end': 103, 'ot_flag': False}, {'start': 104, 'end': 135, 'ot_flag': False}, {'start': 136, 'end': 149, 'ot_flag': False}, {'start': 150, 'end': 217, 'ot_flag': True}, {'start': 218, 'end': 257, 'ot_flag': False}, {'start': 258, 'end': 283, 'ot_flag': False}]
+[detect-4] [INFO] [1796846741.129612447] [detect]: [Opponent Detection]: initialized FrenetConverter object
+[detect-4] [INFO] [1796846741.143602361] [detect]: [Opponent Detection]: received global path
+[controller-1] [INFO] [1796846741.148038309] [controller]: Initializing MAP  controller
+[controller-1] [INFO] [1796846741.179466014] [controller]: Controller Manager waiting for messages...
+[controller-1] [INFO] [1796846741.185143061] [controller]: Received waypoint array
+[detect-4] [WARN] [1796846741.281277613] [detect]: Could not transform between 'map' and '' (tried scan time and latest): Invalid argument "" passed to lookupTransform argument source_frame - in tf2 frame_ids cannot be empty
+[spline_planner-3] [INFO] [1796846741.502925832] [spline_planner]: Received State message.
+[spline_planner-3] [INFO] [1796846741.503406707] [spline_planner]: All required messages received. Continuing...
+[controller-1] [INFO] [1796846741.539070376] [controller]: Received car state messages
+[controller-1] [INFO] [1796846741.611842629] [controller]: Received track length
+[controller-1] [INFO] [1796846741.612168846] [controller]: All required messages received. Continuing...
+[controller-1] [INFO] [1796846741.635186833] [controller]: Controller ready
+[controller-1] [INFO] [1796846741.637233181] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.638359716] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.639571032] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.640717860] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.641829352] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.642729302] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.643522135] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.644189629] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.645075868] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.645839501] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.646560690] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.647208174] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.647835784] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.648965226] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.649980816] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.650681466] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.651323006] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.651979979] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.652892336] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.653954829] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.654869046] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.655750325] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.656844415] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.657767137] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.659023989] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.659826495] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.661852186] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.662527912] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.663136596] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.663743458] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.664413905] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.665065363] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.665820738] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.666620190] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.667314394] [controller]: Updated parameters
+[controller-1] [INFO] [1796846741.667968314] [controller]: Updated parameters
+[spline_planner-3] [INFO] [1796846744.028476310] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.25 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[controller-1] [INFO] [1796846745.779995857] [controller]: Updated parameters
+[spline_planner-3] [INFO] [1796846759.965556417] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.1 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[spline_planner-3] [INFO] [1796846855.506948700] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.556270845] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.605963355] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.656263778] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.706287732] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.756389731] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.806049985] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.856051778] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.906190018] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846855.956222088] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.006358805] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.056300162] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.105917499] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.156701766] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.206264934] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.256200907] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.305949194] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.356272442] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.406094277] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.456264937] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.506088813] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.556157597] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.606153233] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.656226896] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.706063668] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.756056031] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.806036081] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.856164453] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.906030974] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846856.956436505] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.006044169] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.056150936] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.106626051] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.156595414] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.206144373] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.256152475] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.306143305] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.356486900] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.406251936] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796846857.456226570] [spline_planner]: Can't switch sides, because we are not on the raceline
+[state_machine-2] [INFO] [1796846857.731387416] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.756498140] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.781441847] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.806301260] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.831266244] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.856402848] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.881329137] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.906438888] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.931514105] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.956513861] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846857.981288599] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.006368307] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.031480561] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.056284009] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.081266418] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.106347636] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.131576519] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.156354855] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.181359968] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.206480412] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.231305405] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.256462185] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.281309355] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.306416571] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.331604157] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.356334960] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.381369325] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.406422983] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.431302272] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.456323031] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.481274685] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.506451744] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.531323281] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.556646518] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.581354278] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.606392290] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.631359267] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.656544755] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.681308951] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.706385147] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.731365943] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.756595949] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.781305888] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.806350734] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.831674125] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.856328037] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.881460737] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.906455988] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.931290469] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846858.956332158] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846859.556378417] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846859.581293340] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846859.606351477] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846859.631295478] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846859.656690789] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846859.681331215] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846859.706301858] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[state_machine-2] [INFO] [1796846859.731621329] [state_machine]: O_FREE False, obs dist to ot lane: 0.2805711142178114 m
+[spline_planner-3] [INFO] [1796846890.911872994] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.1 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[controller-1] [INFO] [1796846891.008154842] [controller]: Updated parameters
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [tracking-5]: sending signal 'SIGINT' to process[tracking-5]
+[INFO] [detect-4]: sending signal 'SIGINT' to process[detect-4]
+[INFO] [spline_planner-3]: sending signal 'SIGINT' to process[spline_planner-3]
+[INFO] [state_machine-2]: sending signal 'SIGINT' to process[state_machine-2]
+[INFO] [controller-1]: sending signal 'SIGINT' to process[controller-1]
+[tracking-5] Traceback (most recent call last):
+[tracking-5]   File "~/ws/install/perception/lib/perception/tracking", line 33, in <module>
+[tracking-5]     sys.exit(load_entry_point('perception', 'console_scripts', 'tracking')())
+[tracking-5]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "~/ws/build/perception/perception/tracking.py", line 1114, in main
+[tracking-5]     rclpy.spin(tracker)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[tracking-5]     executor.spin_once()
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[tracking-5]     self._spin_once_impl(timeout_sec)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[tracking-5]     handler, entity, node = self.wait_for_ready_callbacks(
+[tracking-5]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[tracking-5]     return next(self._cb_iter)
+[tracking-5]            ^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[tracking-5]     wait_set.wait(timeout_nsec)
+[tracking-5] KeyboardInterrupt
+[spline_planner-3] Traceback (most recent call last):
+[spline_planner-3]   File "~/ws/install/spline_planner/lib/spline_planner/spline_planner", line 33, in <module>
+[spline_planner-3]     sys.exit(load_entry_point('spline-planner', 'console_scripts', 'spline_planner')())
+[spline_planner-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "~/ws/build/spline_planner/spline_planner/spline_planner.py", line 643, in main
+[spline_planner-3]     rclpy.spin(spline_planner)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[spline_planner-3]     executor.spin_once()
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[state_machine-2] Traceback (most recent call last):
+[state_machine-2]   File "~/ws/install/state_machine/lib/state_machine/state_machine", line 33, in <module>
+[spline_planner-3]     self._spin_once_impl(timeout_sec)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[spline_planner-3]     handler, entity, node = self.wait_for_ready_callbacks(
+[spline_planner-3]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[state_machine-2]     sys.exit(load_entry_point('state-machine', 'console_scripts', 'state_machine')())
+[state_machine-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "~/ws/build/state_machine/state_machine/state_machine.py", line 571, in main
+[spline_planner-3]     return next(self._cb_iter)
+[spline_planner-3]            ^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[controller-1] Traceback (most recent call last):
+[controller-1]   File "~/ws/install/controller/lib/controller/controller", line 33, in <module>
+[state_machine-2]     rclpy.spin(state_machine)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[spline_planner-3]     wait_set.wait(timeout_nsec)
+[spline_planner-3] KeyboardInterrupt
+[controller-1]     sys.exit(load_entry_point('controller', 'console_scripts', 'controller')())
+[controller-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "~/ws/build/controller/controller/controller_manager.py", line 745, in main
+[state_machine-2]     executor.spin_once()
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[state_machine-2]     self._spin_once_impl(timeout_sec)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[state_machine-2]     handler, entity, node = self.wait_for_ready_callbacks(
+[controller-1]     rclpy.spin(node)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[controller-1]     executor.spin_once()
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[controller-1]     self._spin_once_impl(timeout_sec)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[state_machine-2]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[controller-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[controller-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[state_machine-2]     return next(self._cb_iter)
+[controller-1]     return next(self._cb_iter)
+[controller-1]            ^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[controller-1]     wait_set.wait(timeout_nsec)
+[controller-1] KeyboardInterrupt
+[state_machine-2]            ^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[state_machine-2]     wait_set.wait(timeout_nsec)
+[state_machine-2] KeyboardInterrupt
+[detect-4] [INFO] [1796846919.649739381] [detect]: KeyboardInterrupt
+[detect-4] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[detect-4] Traceback (most recent call last):
+[detect-4]   File "~/ws/install/perception/lib/perception/detect", line 33, in <module>
+[detect-4]     sys.exit(load_entry_point('perception', 'console_scripts', 'detect')())
+[detect-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detect-4]   File "~/ws/build/perception/perception/detect.py", line 700, in main
+[detect-4]     rclpy.shutdown()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[detect-4]     _shutdown(context=context)
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[detect-4]     context.shutdown()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[detect-4]     self.__context.shutdown()
+[detect-4] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[detect-4] The following exception was never retrieved: cannot use Destroyable because destruction was requested
+[ERROR] [state_machine-2]: process has died [pid 1824, exit code -2, cmd '~/ws/install/state_machine/lib/state_machine/state_machine --ros-args -r __node:=state_machine --params-file ~/ws/install/stack_master/share/stack_master/config/state_machine_params.yaml --params-file /tmp/launch_params_962yjxgg'].
+[ERROR] [spline_planner-3]: process has died [pid 1825, exit code -2, cmd '~/ws/install/spline_planner/lib/spline_planner/spline_planner --ros-args -r __node:=spline_planner'].
+[ERROR] [controller-1]: process has died [pid 1823, exit code -2, cmd '~/ws/install/controller/lib/controller/controller --ros-args -r __node:=controller --params-file /tmp/launch_params_hx3_jc9o --params-file /tmp/launch_params_6r1_umzp'].
+[ERROR] [tracking-5]: process has died [pid 1827, exit code -2, cmd '~/ws/install/perception/lib/perception/tracking --ros-args --log-level warn --ros-args -r __node:=tracking --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].
+[ERROR] [detect-4]: process has died [pid 1826, exit code 1, cmd '~/ws/install/perception/lib/perception/detect --ros-args --log-level info --ros-args -r __node:=detect --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].

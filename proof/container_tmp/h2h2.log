@@ -1,0 +1,512 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-09-20-15-46-726058-HOST-5103
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller-1]: process started with pid [5142]
+[INFO] [state_machine-2]: process started with pid [5143]
+[INFO] [spline_planner-3]: process started with pid [5144]
+[INFO] [detect-4]: process started with pid [5145]
+[INFO] [tracking-5]: process started with pid [5146]
+[state_machine-2] [INFO] [1796847347.514830549] [state_machine]: Waiting for global waypoints message
+[spline_planner-3] [INFO] [1796847347.589354933] [spline_planner]: Carstate Node waiting for Odometry messages...
+[detect-4] [INFO] [1796847347.729644636] [detect]: Measuring: False
+[detect-4] [INFO] [1796847347.730063481] [detect]: From Bag: False
+[controller-1] [INFO] [1796847348.645583544] [controller]: service not available, waiting again...
+[state_machine-2] [INFO] [1796847349.162574070] [state_machine]: Waiting for global waypoints message
+[controller-1] [INFO] [1796847349.162649074] [controller]: Using NUC2_hangar_pacejka
+[controller-1] [INFO] [1796847349.194979827] [controller]: Initializing MAP  controller
+[controller-1] [INFO] [1796847349.221273560] [controller]: Controller Manager waiting for messages...
+[spline_planner-3] [INFO] [1796847349.314046207] [spline_planner]: Received Global Waypoints message.
+[state_machine-2] [INFO] [1796847349.316691250] [state_machine]: Waiting for scaled global waypoints message
+[detect-4] [INFO] [1796847349.317547810] [detect]: [Opponent Detection]: initialized FrenetConverter object
+[detect-4] [INFO] [1796847349.318674045] [detect]: [Opponent Detection]: received global path
+[detect-4] [WARN] [1796847349.422730591] [detect]: Could not transform between 'map' and '' (tried scan time and latest): Invalid argument "" passed to lookupTransform argument source_frame - in tf2 frame_ids cannot be empty
+[spline_planner-3] [INFO] [1796847349.525978702] [spline_planner]: Received Scaled Global Waypoints message.
+[state_machine-2] [INFO] [1796847349.529827117] [state_machine]: Waiting for car state frenet message
+[controller-1] [INFO] [1796847349.612094432] [controller]: Received track length
+[spline_planner-3] [INFO] [1796847349.716155528] [spline_planner]: Received State message.
+[spline_planner-3] [INFO] [1796847349.716722461] [spline_planner]: All required messages received. Continuing...
+[state_machine-2] [INFO] [1796847349.718787533] [state_machine]: Waiting for car state pose message
+[controller-1] [INFO] [1796847349.774718120] [controller]: Received car state messages
+[state_machine-2] [INFO] [1796847349.783526206] [state_machine]: Got 9 sectors
+[state_machine-2] [INFO] [1796847349.783862590] [state_machine]: Getting OT params: ['Overtaking_sector0.start', 'Overtaking_sector1.start', 'Overtaking_sector2.start', 'Overtaking_sector3.start', 'Overtaking_sector4.start', 'Overtaking_sector5.start', 'Overtaking_sector6.start', 'Overtaking_sector7.start', 'Overtaking_sector8.start', 'Overtaking_sector0.end', 'Overtaking_sector1.end', 'Overtaking_sector2.end', 'Overtaking_sector3.end', 'Overtaking_sector4.end', 'Overtaking_sector5.end', 'Overtaking_sector6.end', 'Overtaking_sector7.end', 'Overtaking_sector8.end', 'Overtaking_sector0.ot_flag', 'Overtaking_sector1.ot_flag', 'Overtaking_sector2.ot_flag', 'Overtaking_sector3.ot_flag', 'Overtaking_sector4.ot_flag', 'Overtaking_sector5.ot_flag', 'Overtaking_sector6.ot_flag', 'Overtaking_sector7.ot_flag', 'Overtaking_sector8.ot_flag']
+[state_machine-2] [INFO] [1796847349.785801737] [state_machine]: OT sectors obtained: [{'start': 0, 'end': 27, 'ot_flag': False}, {'start': 28, 'end': 49, 'ot_flag': False}, {'start': 50, 'end': 78, 'ot_flag': False}, {'start': 79, 'end': 103, 'ot_flag': False}, {'start': 104, 'end': 135, 'ot_flag': False}, {'start': 136, 'end': 149, 'ot_flag': False}, {'start': 150, 'end': 217, 'ot_flag': True}, {'start': 218, 'end': 257, 'ot_flag': False}, {'start': 258, 'end': 283, 'ot_flag': False}]
+[controller-1] [INFO] [1796847349.807103211] [controller]: Received waypoint array
+[controller-1] [INFO] [1796847349.807393399] [controller]: All required messages received. Continuing...
+[controller-1] [INFO] [1796847349.830198078] [controller]: Controller ready
+[controller-1] [INFO] [1796847349.831481222] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.832729813] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.833428458] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.834074886] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.834752838] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.835377768] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.836008975] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.836653401] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.837323914] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.837953966] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.838556498] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.839161709] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.839795008] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.840463663] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.841736743] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.842437806] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.843328651] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.844573058] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.845554904] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.846212225] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.846844757] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.847460707] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.848068677] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.848672688] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.849320892] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.849974839] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.850617327] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.851279318] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.852005511] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.852643093] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.853417843] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.854325343] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.855030093] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.856510604] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.857772476] [controller]: Updated parameters
+[controller-1] [INFO] [1796847349.858437407] [controller]: Updated parameters
+[spline_planner-3] [INFO] [1796847350.369807361] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.419648459] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.469671127] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.519549583] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.569584486] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.619710038] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.669790000] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.720009222] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.770304276] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.819534368] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.869595592] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.920020991] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847350.969794507] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.019687057] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.069666035] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.119486043] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.169686393] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.219602576] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.269847281] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.319631815] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.369709397] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.419644155] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.469691322] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.519631888] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.569600137] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.619616997] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.669629258] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.719512007] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.769764881] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.819701336] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.869841991] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.919608212] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847351.969601048] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.019578326] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.025574596] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.25 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[spline_planner-3] [INFO] [1796847352.069694383] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.119605848] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.169831033] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.219538877] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.269713528] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.319452426] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.369528510] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.419811087] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.469810932] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.519736385] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.569599477] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.619826354] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.669817894] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.719752238] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.769892741] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.819480108] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.869573054] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.919515234] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847352.969985321] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.019505933] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.069881188] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.119613477] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.169602456] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.220220523] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.270286093] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.319635701] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.369731943] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.419776891] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.469751452] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.519753055] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.569755884] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.620084926] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.670012697] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.719509495] [spline_planner]: Can't switch sides, because we are not on the raceline
+[controller-1] [INFO] [1796847353.727116646] [controller]: Updated parameters
+[spline_planner-3] [INFO] [1796847353.769602933] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.819725676] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.869577939] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.919672778] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847353.969557501] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.019521287] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.069592638] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.119587568] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.169802588] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.219554532] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.269897327] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.319696609] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.369713221] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.419811478] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.469856848] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.519923377] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.569854412] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.619846015] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.669697456] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.719563077] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.769658084] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.819726314] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.869965175] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.919703416] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847354.969942160] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.019451285] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.069754204] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.120141022] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.169900187] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.219714766] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.270016702] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.319470533] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.370068429] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.419612810] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.469700626] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.519596855] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.569666655] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.619601396] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.670389697] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.719633070] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.769885961] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.820109133] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.869581955] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.919953512] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847355.969589652] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.019717278] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.069616239] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.119605056] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.169994215] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.219797367] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.269566457] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.319644345] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.369553766] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.419984683] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.469582157] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.519649946] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.569898194] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.619577210] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.669926630] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.719641741] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.769764273] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.819633144] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.869630293] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.919655205] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847356.969720190] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.019508944] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.069830699] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.119683880] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.169975889] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.219499396] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.269763794] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.319557606] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.369826044] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.419542607] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.469911863] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.519498717] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.569706009] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.619512383] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.669856438] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.719789989] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.770131465] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.819619291] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.869931651] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.919706131] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847357.970406795] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.019569753] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.069627126] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.119604843] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.169827997] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.219499745] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.269579707] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.319754800] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.369617359] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.419755138] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.469565533] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.519657885] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.570029043] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.619667114] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.669936517] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.719678535] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.769848316] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.819579063] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.869632235] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.919515318] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847358.969549876] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.019634529] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.069733211] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.120061215] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.169801718] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.219623525] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.269645610] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.319594409] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.369680827] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.419636650] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.469687550] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.519678283] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.569677573] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.619643275] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.669768804] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.719557423] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.769671353] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.819622701] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.869614992] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.919740508] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847359.969620655] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.020096209] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.069686274] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.120259792] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.169688925] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.219644473] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.269843177] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.319648895] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.369717087] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.419572238] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.469725579] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.519693795] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.569564122] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.619651081] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.669849811] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.719526988] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.769668690] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.819916730] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.869875863] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.919843760] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847360.969614688] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847361.019572143] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847361.069692674] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847361.119568090] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847361.169719477] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847361.219496681] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847364.626709909] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847364.669817410] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847364.720063288] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847364.769776775] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847364.819735840] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847364.869599354] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847364.919900867] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847364.969897640] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.020140435] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.069797295] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.119641261] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.169767813] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.219789660] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.269681379] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.319701950] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.369661904] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.419767220] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.469935070] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.519556827] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.569794575] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.619799868] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.669613204] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.719566430] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.769739219] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.819616579] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.869844108] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.919710587] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847365.970277756] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.019791355] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.069799365] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.119845153] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.169918595] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.219530914] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.269851230] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.319572633] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.369711305] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.419416264] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.469874725] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.519658847] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.569596142] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.619487493] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.669783020] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.719884690] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.769603155] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.819804261] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.869755133] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.919892990] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847366.969774333] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.019627068] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.069955085] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.119835180] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.169842532] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.219719560] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.269878284] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.319544066] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.369760678] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.419582489] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.469729328] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.519599971] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.569647562] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.619660365] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.670067172] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.719877983] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.769648627] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.819697063] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.869808108] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.919644820] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847367.969851581] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.019711101] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.069764853] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.119859041] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.169616544] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.219771770] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.270243783] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.320240353] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.370108163] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.420057909] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.470334669] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.519554366] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.569826751] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.619608211] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.669687791] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.719675634] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.769576199] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.819971317] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.869791411] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.920210493] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847368.969569495] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.019928209] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.069792333] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.120195618] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.169794385] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.219869566] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.270023406] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.319578616] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.369561203] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.419619298] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.469724292] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.519461644] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.569819549] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.595151423] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.1 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[spline_planner-3] [INFO] [1796847369.619674303] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.669709895] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.719682695] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.769850508] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.819708053] [spline_planner]: Can't switch sides, because we are not on the raceline
+[controller-1] [INFO] [1796847369.851404781] [controller]: Updated parameters
+[spline_planner-3] [INFO] [1796847369.869963797] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.919781183] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847369.969633274] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847370.019899779] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847370.069742818] [spline_planner]: Can't switch sides, because we are not on the raceline
+[spline_planner-3] [INFO] [1796847370.119741178] [spline_planner]: Can't switch sides, because we are not on the raceline
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [tracking-5]: sending signal 'SIGINT' to process[tracking-5]
+[INFO] [detect-4]: sending signal 'SIGINT' to process[detect-4]
+[INFO] [spline_planner-3]: sending signal 'SIGINT' to process[spline_planner-3]
+[INFO] [state_machine-2]: sending signal 'SIGINT' to process[state_machine-2]
+[INFO] [controller-1]: sending signal 'SIGINT' to process[controller-1]
+[tracking-5] Traceback (most recent call last):
+[tracking-5]   File "~/ws/install/perception/lib/perception/tracking", line 33, in <module>
+[tracking-5]     sys.exit(load_entry_point('perception', 'console_scripts', 'tracking')())
+[tracking-5]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "~/ws/build/perception/perception/tracking.py", line 1114, in main
+[tracking-5]     rclpy.spin(tracker)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[tracking-5]     executor.spin_once()
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[tracking-5]     self._spin_once_impl(timeout_sec)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[spline_planner-3] Traceback (most recent call last):
+[spline_planner-3]   File "~/ws/install/spline_planner/lib/spline_planner/spline_planner", line 33, in <module>
+[spline_planner-3]     sys.exit(load_entry_point('spline-planner', 'console_scripts', 'spline_planner')())
+[spline_planner-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "~/ws/build/spline_planner/spline_planner/spline_planner.py", line 643, in main
+[tracking-5]     handler, entity, node = self.wait_for_ready_callbacks(
+[tracking-5]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[tracking-5]     return next(self._cb_iter)
+[tracking-5]            ^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[spline_planner-3]     rclpy.spin(spline_planner)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[spline_planner-3]     executor.spin_once()
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[spline_planner-3]     self._spin_once_impl(timeout_sec)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[state_machine-2] Traceback (most recent call last):
+[state_machine-2]   File "~/ws/install/state_machine/lib/state_machine/state_machine", line 33, in <module>
+[state_machine-2]     sys.exit(load_entry_point('state-machine', 'console_scripts', 'state_machine')())
+[state_machine-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "~/ws/build/state_machine/state_machine/state_machine.py", line 571, in main
+[tracking-5]     wait_set.wait(timeout_nsec)
+[tracking-5] KeyboardInterrupt
+[spline_planner-3]     handler, entity, node = self.wait_for_ready_callbacks(
+[spline_planner-3]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[spline_planner-3]     return next(self._cb_iter)
+[spline_planner-3]            ^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[state_machine-2]     rclpy.spin(state_machine)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[state_machine-2]     executor.spin_once()
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[state_machine-2]     self._spin_once_impl(timeout_sec)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[controller-1] Traceback (most recent call last):
+[controller-1]   File "~/ws/install/controller/lib/controller/controller", line 33, in <module>
+[spline_planner-3]     wait_set.wait(timeout_nsec)
+[spline_planner-3] KeyboardInterrupt
+[controller-1]     sys.exit(load_entry_point('controller', 'console_scripts', 'controller')())
+[controller-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "~/ws/build/controller/controller/controller_manager.py", line 745, in main
+[state_machine-2]     handler, entity, node = self.wait_for_ready_callbacks(
+[state_machine-2]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[controller-1]     rclpy.spin(node)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[state_machine-2]     return next(self._cb_iter)
+[state_machine-2]            ^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[controller-1]     executor.spin_once()
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[controller-1]     self._spin_once_impl(timeout_sec)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[controller-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[state_machine-2]     wait_set.wait(timeout_nsec)
+[state_machine-2] KeyboardInterrupt
+[controller-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[controller-1]     return next(self._cb_iter)
+[controller-1]            ^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[controller-1]     wait_set.wait(timeout_nsec)
+[controller-1] KeyboardInterrupt
+[detect-4] [INFO] [1796847370.162876051] [detect]: KeyboardInterrupt
+[detect-4] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[detect-4] Traceback (most recent call last):
+[detect-4]   File "~/ws/install/perception/lib/perception/detect", line 33, in <module>
+[detect-4]     sys.exit(load_entry_point('perception', 'console_scripts', 'detect')())
+[detect-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detect-4]   File "~/ws/build/perception/perception/detect.py", line 700, in main
+[detect-4]     rclpy.shutdown()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[detect-4]     _shutdown(context=context)
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[detect-4]     context.shutdown()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[detect-4]     self.__context.shutdown()
+[detect-4] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[detect-4] The following exception was never retrieved: cannot use Destroyable because destruction was requested
+[ERROR] [state_machine-2]: process has died [pid 5143, exit code -2, cmd '~/ws/install/state_machine/lib/state_machine/state_machine --ros-args -r __node:=state_machine --params-file ~/ws/install/stack_master/share/stack_master/config/state_machine_params.yaml --params-file /tmp/launch_params_dm21umnc'].
+[ERROR] [spline_planner-3]: process has died [pid 5144, exit code -2, cmd '~/ws/install/spline_planner/lib/spline_planner/spline_planner --ros-args -r __node:=spline_planner'].
+[ERROR] [controller-1]: process has died [pid 5142, exit code -2, cmd '~/ws/install/controller/lib/controller/controller --ros-args -r __node:=controller --params-file /tmp/launch_params_8x4quh1h --params-file /tmp/launch_params_depb_d0y'].
+[ERROR] [tracking-5]: process has died [pid 5146, exit code -2, cmd '~/ws/install/perception/lib/perception/tracking --ros-args --log-level warn --ros-args -r __node:=tracking --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].
+[ERROR] [detect-4]: process has died [pid 5145, exit code 1, cmd '~/ws/install/perception/lib/perception/detect --ros-args --log-level info --ros-args -r __node:=detect --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].

@@ -1,0 +1,33 @@
+[  1.09] SAMPLE None s=? cmd=n/a gap(obs.s_start-s)=n/a | obs none
+[  2.09] SAMPLE None s=14.28 d=+0.19 vs=0.60 cmd=n/a gap(obs.s_start-s)=18.63 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  2.64] STATE None -> StateType.GB_TRACK  s=14.64 d=+0.11 vs=0.66 gap=18.28
+[  3.09] SAMPLE StateType.GB_TRACK s=14.99 d=+0.05 vs=0.83 cmd=1.17 gap(obs.s_start-s)=17.92 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  4.09] SAMPLE StateType.GB_TRACK s=15.79 d=-0.03 vs=0.95 cmd=1.32 gap(obs.s_start-s)=17.13 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  5.09] SAMPLE StateType.GB_TRACK s=16.66 d=-0.03 vs=0.93 cmd=1.46 gap(obs.s_start-s)=16.26 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  6.09] SAMPLE StateType.GB_TRACK s=17.25 d=-0.04 vs=0.44 cmd=1.54 gap(obs.s_start-s)=15.66 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  7.09] SAMPLE StateType.GB_TRACK s=17.94 d=-0.02 vs=0.74 cmd=1.62 gap(obs.s_start-s)=14.97 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  8.09] SAMPLE StateType.GB_TRACK s=18.19 d=-0.05 vs=0.22 cmd=1.65 gap(obs.s_start-s)=14.72 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[  9.09] SAMPLE StateType.GB_TRACK s=18.84 d=+0.00 vs=0.30 cmd=1.71 gap(obs.s_start-s)=14.07 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 10.09] SAMPLE StateType.GB_TRACK s=19.47 d=+0.04 vs=0.47 cmd=1.77 gap(obs.s_start-s)=13.45 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 11.09] SAMPLE StateType.GB_TRACK s=20.10 d=-0.02 vs=0.46 cmd=1.61 gap(obs.s_start-s)=12.81 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 12.09] SAMPLE StateType.GB_TRACK s=20.84 d=-0.19 vs=0.87 cmd=1.42 gap(obs.s_start-s)=12.08 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 13.09] SAMPLE StateType.GB_TRACK s=21.69 d=-0.31 vs=0.83 cmd=1.26 gap(obs.s_start-s)=11.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 14.09] SAMPLE StateType.GB_TRACK s=22.51 d=-0.43 vs=0.68 cmd=1.13 gap(obs.s_start-s)=10.40 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 15.09] SAMPLE StateType.GB_TRACK s=23.33 d=-0.04 vs=0.62 cmd=0.98 gap(obs.s_start-s)=9.59 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 16.09] SAMPLE StateType.GB_TRACK s=24.24 d=-0.12 vs=0.67 cmd=0.76 gap(obs.s_start-s)=8.67 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 17.09] SAMPLE StateType.GB_TRACK s=24.93 d=-0.13 vs=0.61 cmd=0.75 gap(obs.s_start-s)=7.98 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 18.09] SAMPLE StateType.GB_TRACK s=25.55 d=-0.09 vs=0.60 cmd=0.79 gap(obs.s_start-s)=7.37 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 18.90] STATE StateType.GB_TRACK -> StateType.TRAILING  s=26.28 d=-0.11 vs=0.58 gap=6.64
+[ 19.09] SAMPLE StateType.TRAILING s=26.39 d=-0.10 vs=0.59 cmd=0.73 gap(obs.s_start-s)=6.53 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 20.09] SAMPLE StateType.TRAILING s=27.02 d=-0.04 vs=0.55 cmd=0.75 gap(obs.s_start-s)=5.90 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 21.09] SAMPLE StateType.TRAILING s=27.69 d=+0.02 vs=0.60 cmd=0.84 gap(obs.s_start-s)=5.22 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 22.09] SAMPLE StateType.TRAILING s=0.18 d=-0.07 vs=0.61 cmd=0.80 gap(obs.s_start-s)=4.57 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 23.09] SAMPLE StateType.TRAILING s=0.74 d=-0.04 vs=0.67 cmd=0.88 gap(obs.s_start-s)=4.01 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 24.09] SAMPLE StateType.TRAILING s=1.31 d=-0.06 vs=0.68 cmd=1.03 gap(obs.s_start-s)=3.44 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 26.85] SAMPLE StateType.TRAILING s=1.72 d=-0.04 vs=0.74 cmd=1.12 gap(obs.s_start-s)=3.03 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 27.09] SAMPLE StateType.TRAILING s=3.58 d=-0.35 vs=1.01 cmd=1.13 gap(obs.s_start-s)=1.17 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 28.09] SAMPLE StateType.TRAILING s=4.20 d=-0.34 vs=0.97 cmd=1.13 gap(obs.s_start-s)=0.55 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 29.07] STATE StateType.TRAILING -> StateType.GB_TRACK  s=5.03 d=+0.19 vs=0.91 gap=27.89
+[ 29.09] SAMPLE StateType.GB_TRACK s=5.05 d=+0.20 vs=0.78 cmd=1.20 gap(obs.s_start-s)=27.87 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+[ 30.09] SAMPLE StateType.GB_TRACK s=5.67 d=-0.43 vs=1.06 cmd=1.32 gap(obs.s_start-s)=27.25 | obs s=4.75..5.25 d=+0.00 size=0.00 static=False
+END state=StateType.GB_TRACK s=5.67 d=-0.43 vs=1.06 final_gap=27.25 min_gap=0.02 track_L=28.17

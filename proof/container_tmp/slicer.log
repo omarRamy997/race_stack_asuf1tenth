@@ -1,0 +1,9 @@
+[INFO] [1796845250.507829188] [ot_sector_slicer]: Waiting for global waypoints...
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-user'
+[INFO] [1796845475.346985124] [ot_sector_slicer]: Selected Overtaking Sector IDXs: [-1, 0, 27, 49, 78, 103, 135, 149, 217, 257, 283]
+[INFO] [1796845475.347608798] [ot_sector_slicer]: Dumping to ~/ws/src/race_stack/supervisor/stack_master/maps/iros_2026/ot_sectors.yaml: {'ot_interpolator': {'ros__parameters': {'n_sectors': 10, 'yeet_factor': 1.25, 'spline_len': 30, 'ot_sector_begin': 0.5, 'Overtaking_sector0': {'start': -1, 'end': 0, 'ot_flag': False}, 'Overtaking_sector1': {'start': 1, 'end': 27, 'ot_flag': False}, 'Overtaking_sector2': {'start': 28, 'end': 49, 'ot_flag': False}, 'Overtaking_sector3': {'start': 50, 'end': 78, 'ot_flag': False}, 'Overtaking_sector4': {'start': 79, 'end': 103, 'ot_flag': False}, 'Overtaking_sector5': {'start': 104, 'end': 135, 'ot_flag': False}, 'Overtaking_sector6': {'start': 136, 'end': 149, 'ot_flag': False}, 'Overtaking_sector7': {'start': 150, 'end': 217, 'ot_flag': False}, 'Overtaking_sector8': {'start': 218, 'end': 257, 'ot_flag': False}, 'Overtaking_sector9': {'start': 258, 'end': 283, 'ot_flag': False}}}}
+[INFO] [1796845475.348971378] [ot_sector_slicer]: Writing yaml file and invoking colcon build on stack_master package to install the yaml config for the next use.
+Starting >>> stack_master
+Finished <<< stack_master [1.68s]
+
+Summary: 1 package finished [2.03s]

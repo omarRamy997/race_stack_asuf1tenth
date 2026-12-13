@@ -1,0 +1,5 @@
+Log file created at: 2026/12/08 14:46:11
+Running on machine: HOST
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+F20261208 14:46:11.956413  1750 configuration_file_resolver.cc:45] File 'f110_2d_loc.lua' was not found.

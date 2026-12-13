@@ -1,0 +1,187 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-09-20-16-45-865141-HOST-5944
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller-1]: process started with pid [5983]
+[INFO] [state_machine-2]: process started with pid [5984]
+[INFO] [spline_planner-3]: process started with pid [5985]
+[INFO] [detect-4]: process started with pid [5986]
+[INFO] [tracking-5]: process started with pid [5987]
+[state_machine-2] [INFO] [1796847406.707298808] [state_machine]: Waiting for global waypoints message
+[spline_planner-3] [INFO] [1796847406.892675965] [spline_planner]: Carstate Node waiting for Odometry messages...
+[spline_planner-3] [INFO] [1796847406.943594473] [spline_planner]: Received State message.
+[detect-4] [INFO] [1796847406.974743526] [detect]: Measuring: False
+[detect-4] [INFO] [1796847406.975546665] [detect]: From Bag: False
+[spline_planner-3] [INFO] [1796847407.131724471] [spline_planner]: Received Scaled Global Waypoints message.
+[spline_planner-3] [INFO] [1796847407.142206633] [spline_planner]: Received Global Waypoints message.
+[spline_planner-3] [INFO] [1796847407.142724825] [spline_planner]: All required messages received. Continuing...
+[state_machine-2] [INFO] [1796847407.143720478] [state_machine]: Waiting for scaled global waypoints message
+[controller-1] [INFO] [1796847407.246670647] [controller]: Using NUC2_hangar_pacejka
+[controller-1] [INFO] [1796847407.287098664] [controller]: Initializing MAP  controller
+[controller-1] [INFO] [1796847407.318580767] [controller]: Controller Manager waiting for messages...
+[controller-1] [INFO] [1796847407.319893285] [controller]: Received car state messages
+[state_machine-2] [INFO] [1796847407.530362791] [state_machine]: Waiting for car state frenet message
+[state_machine-2] [INFO] [1796847407.544258583] [state_machine]: Waiting for car state pose message
+[state_machine-2] [INFO] [1796847407.614665629] [state_machine]: Got 9 sectors
+[state_machine-2] [INFO] [1796847407.614999291] [state_machine]: Getting OT params: ['Overtaking_sector0.start', 'Overtaking_sector1.start', 'Overtaking_sector2.start', 'Overtaking_sector3.start', 'Overtaking_sector4.start', 'Overtaking_sector5.start', 'Overtaking_sector6.start', 'Overtaking_sector7.start', 'Overtaking_sector8.start', 'Overtaking_sector0.end', 'Overtaking_sector1.end', 'Overtaking_sector2.end', 'Overtaking_sector3.end', 'Overtaking_sector4.end', 'Overtaking_sector5.end', 'Overtaking_sector6.end', 'Overtaking_sector7.end', 'Overtaking_sector8.end', 'Overtaking_sector0.ot_flag', 'Overtaking_sector1.ot_flag', 'Overtaking_sector2.ot_flag', 'Overtaking_sector3.ot_flag', 'Overtaking_sector4.ot_flag', 'Overtaking_sector5.ot_flag', 'Overtaking_sector6.ot_flag', 'Overtaking_sector7.ot_flag', 'Overtaking_sector8.ot_flag']
+[controller-1] [INFO] [1796847407.618368796] [controller]: Received track length
+[state_machine-2] [INFO] [1796847407.618686176] [state_machine]: OT sectors obtained: [{'start': 0, 'end': 27, 'ot_flag': False}, {'start': 28, 'end': 49, 'ot_flag': False}, {'start': 50, 'end': 78, 'ot_flag': False}, {'start': 79, 'end': 103, 'ot_flag': False}, {'start': 104, 'end': 135, 'ot_flag': False}, {'start': 136, 'end': 149, 'ot_flag': False}, {'start': 150, 'end': 217, 'ot_flag': True}, {'start': 218, 'end': 257, 'ot_flag': False}, {'start': 258, 'end': 283, 'ot_flag': False}]
+[controller-1] [INFO] [1796847407.640438573] [controller]: Received waypoint array
+[controller-1] [INFO] [1796847407.640887717] [controller]: All required messages received. Continuing...
+[controller-1] [INFO] [1796847407.667280336] [controller]: Controller ready
+[controller-1] [INFO] [1796847407.670217825] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.671580525] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.672849551] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.673710445] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.674404919] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.675289327] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.676337851] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.677428799] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.678467835] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.679824492] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.681250023] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.682025274] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.682717132] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.683413875] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.684086585] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.684866338] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.685652029] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.686765703] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.688110521] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.689207585] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.690508637] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.691946572] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.694493811] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.695415039] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.696384007] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.697794564] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.698757426] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.699405264] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.700155305] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.701217900] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.702430092] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.703513157] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.704963962] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.706300677] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.707404339] [controller]: Updated parameters
+[controller-1] [INFO] [1796847407.708489473] [controller]: Updated parameters
+[detect-4] [INFO] [1796847409.165024898] [detect]: [Opponent Detection]: initialized FrenetConverter object
+[detect-4] [INFO] [1796847409.173678337] [detect]: [Opponent Detection]: received global path
+[spline_planner-3] [INFO] [1796847411.064245317] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.25 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[controller-1] [INFO] [1796847412.766964253] [controller]: Updated parameters
+[spline_planner-3] [INFO] [1796847419.449014903] [spline_planner]:  Dynamic reconf triggered new spline params: [-4.0, -3.0, -1.5, 0, 2.0, 3.0, 4.0] [m],
+[spline_planner-3]  evasion apex distance: 0.1 [m],
+[spline_planner-3]  obstacle trajectory treshold: 0.3 [m]
+[spline_planner-3]  obstacle prediciton k_d: 1.0,    obstacle prediciton constant time: 0.15 [s] 
+[controller-1] [INFO] [1796847419.709663362] [controller]: Updated parameters
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [tracking-5]: sending signal 'SIGINT' to process[tracking-5]
+[INFO] [detect-4]: sending signal 'SIGINT' to process[detect-4]
+[INFO] [spline_planner-3]: sending signal 'SIGINT' to process[spline_planner-3]
+[INFO] [state_machine-2]: sending signal 'SIGINT' to process[state_machine-2]
+[INFO] [controller-1]: sending signal 'SIGINT' to process[controller-1]
+[tracking-5] Traceback (most recent call last):
+[tracking-5]   File "~/ws/install/perception/lib/perception/tracking", line 33, in <module>
+[tracking-5]     sys.exit(load_entry_point('perception', 'console_scripts', 'tracking')())
+[tracking-5]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "~/ws/build/perception/perception/tracking.py", line 1114, in main
+[tracking-5]     rclpy.spin(tracker)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[tracking-5]     executor.spin_once()
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[tracking-5]     self._spin_once_impl(timeout_sec)
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[tracking-5]     raise handler.exception()
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[tracking-5]     result = coro.send(None)
+[tracking-5]              ^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[spline_planner-3] Traceback (most recent call last):
+[spline_planner-3]   File "~/ws/install/spline_planner/lib/spline_planner/spline_planner", line 33, in <module>
+[tracking-5]     call_coroutine = take_from_wait_list(entity)
+[tracking-5]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[tracking-5]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[tracking-5]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[tracking-5] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[spline_planner-3]     sys.exit(load_entry_point('spline-planner', 'console_scripts', 'spline_planner')())
+[spline_planner-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[spline_planner-3]   File "~/ws/build/spline_planner/spline_planner/spline_planner.py", line 643, in main
+[spline_planner-3]     rclpy.spin(spline_planner)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[spline_planner-3]     executor.spin_once()
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[spline_planner-3]     self._spin_once_impl(timeout_sec)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 924, in _spin_once_impl
+[spline_planner-3]     handler()
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 270, in __call__
+[spline_planner-3]     self._execute_coroutine_step(self._handler)
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[spline_planner-3]     result = coro.send(None)
+[state_machine-2] Traceback (most recent call last):
+[state_machine-2]   File "~/ws/install/state_machine/lib/state_machine/state_machine", line 33, in <module>
+[state_machine-2]     sys.exit(load_entry_point('state-machine', 'console_scripts', 'state_machine')())
+[state_machine-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "~/ws/build/state_machine/state_machine/state_machine.py", line 571, in main
+[state_machine-2]     rclpy.spin(state_machine)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[state_machine-2]     executor.spin_once()
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[spline_planner-3]              ^^^^^^^^^^^^^^^
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 609, in handler
+[state_machine-2]     self._spin_once_impl(timeout_sec)
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[state_machine-2]     handler, entity, node = self.wait_for_ready_callbacks(
+[state_machine-2]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[spline_planner-3]     gc.trigger()
+[spline_planner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/guard_condition.py", line 34, in trigger
+[spline_planner-3]     self.__gc.trigger_guard_condition()
+[spline_planner-3] KeyboardInterrupt
+[controller-1] Traceback (most recent call last):
+[controller-1]   File "~/ws/install/controller/lib/controller/controller", line 33, in <module>
+[controller-1]     sys.exit(load_entry_point('controller', 'console_scripts', 'controller')())
+[controller-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "~/ws/build/controller/controller/controller_manager.py", line 745, in main
+[state_machine-2]     return next(self._cb_iter)
+[state_machine-2]            ^^^^^^^^^^^^^^^^^^^
+[state_machine-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[state_machine-2]     wait_set.wait(timeout_nsec)
+[state_machine-2] KeyboardInterrupt
+[controller-1]     rclpy.spin(node)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[controller-1]     executor.spin_once()
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[controller-1]     self._spin_once_impl(timeout_sec)
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[controller-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[controller-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[controller-1]     return next(self._cb_iter)
+[controller-1]            ^^^^^^^^^^^^^^^^^^^
+[controller-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[controller-1]     wait_set.wait(timeout_nsec)
+[controller-1] KeyboardInterrupt
+[detect-4] [INFO] [1796847420.062447309] [detect]: KeyboardInterrupt
+[detect-4] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[detect-4] Traceback (most recent call last):
+[detect-4]   File "~/ws/install/perception/lib/perception/detect", line 33, in <module>
+[detect-4]     sys.exit(load_entry_point('perception', 'console_scripts', 'detect')())
+[detect-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detect-4]   File "~/ws/build/perception/perception/detect.py", line 700, in main
+[detect-4]     rclpy.shutdown()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[detect-4]     _shutdown(context=context)
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[detect-4]     context.shutdown()
+[detect-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[detect-4]     self.__context.shutdown()
+[detect-4] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[detect-4] The following exception was never retrieved: cannot use Destroyable because destruction was requested
+[detect-4] The following exception was never retrieved: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[ERROR] [state_machine-2]: process has died [pid 5984, exit code -2, cmd '~/ws/install/state_machine/lib/state_machine/state_machine --ros-args -r __node:=state_machine --params-file ~/ws/install/stack_master/share/stack_master/config/state_machine_params.yaml --params-file /tmp/launch_params_agcfl4tz'].
+[ERROR] [spline_planner-3]: process has died [pid 5985, exit code -2, cmd '~/ws/install/spline_planner/lib/spline_planner/spline_planner --ros-args -r __node:=spline_planner'].
+[ERROR] [controller-1]: process has died [pid 5983, exit code -2, cmd '~/ws/install/controller/lib/controller/controller --ros-args -r __node:=controller --params-file /tmp/launch_params_r567pjyv --params-file /tmp/launch_params_rli6xdmq'].
+[ERROR] [detect-4]: process has died [pid 5986, exit code 1, cmd '~/ws/install/perception/lib/perception/detect --ros-args --log-level info --ros-args -r __node:=detect --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].
+[ERROR] [tracking-5]: process has died [pid 5987, exit code 1, cmd '~/ws/install/perception/lib/perception/tracking --ros-args --log-level warn --ros-args -r __node:=tracking --params-file ~/ws/install/stack_master/share/stack_master/config/opponent_tracker_params.yaml'].

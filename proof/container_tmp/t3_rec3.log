@@ -1,0 +1,33 @@
+[   0.02] attempt 3: recorder v2 up
+[   6.67] STATE StateType.GB_TRACK (s=10.80)
+[   8.32] evasion_dist=0.25 -> True
+[  10.02] blind_trailing_speed=0.8 -> True
+[  10.12] Overtaking_sector6 = {'ot_flag': True, 'start': 150, 'end': 217}
+[  11.92] s=25.11 in window -> spawn obstacle; tracking stopped
+[  11.98] obstacle up (pid 6336); recording
+[  12.02] FINISH: ABORT: |d|=26.635 m > 1.0 at s=24.06
+{
+ "attempt": 3,
+ "reason": "ABORT: |d|=26.635 m > 1.0 at s=24.06",
+ "passed": false,
+ "clearance": null,
+ "max_abs_d": {
+  "d": -26.6347,
+  "t": 11.9792,
+  "s": 24.059
+ },
+ "log_counts": {
+  "O_FREE_False": 0,
+  "TRACKBOUNDS": 0,
+  "watchdog": 0,
+  "rosout_collision": 0,
+  "opponent_collision_true": 0
+ },
+ "state_sequence": [
+  [
+   6.67,
+   "StateType.GB_TRACK",
+   10.796
+  ]
+ ]
+}

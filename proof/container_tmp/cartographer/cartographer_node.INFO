@@ -1,0 +1,5 @@
+Log file created at: 2026/12/09 20:16:15
+Running on machine: HOST
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+E20261209 20:16:15.008232   827 map_builder_bridge.cpp:180] Requested submap 0 from trajectory 1 but it does not exist: maybe it has been trimmed.

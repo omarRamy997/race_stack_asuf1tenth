@@ -1,0 +1,52 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-08-15-00-50-763003-HOST-6372
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [collision_detector-1]: process started with pid [6386]
+[INFO] [obstacle_publisher-2]: process started with pid [6387]
+[collision_detector-1] [INFO] [1796742052.488905350] [collision_detector]: Waiting for global waypoints...
+[obstacle_publisher-2] [INFO] [1796742053.241032799] [obstacle_publisher]: Waiting for global waypoints message
+[obstacle_publisher-2] [INFO] [1796742054.213828687] [obstacle_publisher]: Waiting for global waypoints message
+[obstacle_publisher-2] [INFO] [1796742054.229124758] [obstacle_publisher]: Got global waypoints message
+[obstacle_publisher-2] [INFO] [1796742054.259531524] [obstacle_publisher]: Obstacle Publisher Ready
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [obstacle_publisher-2]: sending signal 'SIGINT' to process[obstacle_publisher-2]
+[INFO] [collision_detector-1]: sending signal 'SIGINT' to process[collision_detector-1]
+[obstacle_publisher-2] Traceback (most recent call last):
+[obstacle_publisher-2]   File "~/ws/install/opponent_publisher/lib/opponent_publisher/obstacle_publisher", line 33, in <module>
+[obstacle_publisher-2]     sys.exit(load_entry_point('opponent-publisher', 'console_scripts', 'obstacle_publisher')())
+[collision_detector-1] Traceback (most recent call last):
+[collision_detector-1]   File "~/ws/install/opponent_publisher/lib/opponent_publisher/collision_detector", line 33, in <module>
+[obstacle_publisher-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[obstacle_publisher-2]   File "~/ws/build/opponent_publisher/opponent_publisher/obstacle_publisher.py", line 346, in main
+[collision_detector-1]     sys.exit(load_entry_point('opponent-publisher', 'console_scripts', 'collision_detector')())
+[obstacle_publisher-2]     rclpy.spin(obstacle_publisher)
+[collision_detector-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[collision_detector-1]   File "~/ws/build/opponent_publisher/opponent_publisher/collision_detector.py", line 123, in main
+[collision_detector-1]     rclpy.spin(detector)
+[collision_detector-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[obstacle_publisher-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[obstacle_publisher-2]     executor.spin_once()
+[obstacle_publisher-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[collision_detector-1]     executor.spin_once()
+[collision_detector-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[collision_detector-1]     self._spin_once_impl(timeout_sec)
+[collision_detector-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[obstacle_publisher-2]     self._spin_once_impl(timeout_sec)
+[obstacle_publisher-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[collision_detector-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[collision_detector-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[collision_detector-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[collision_detector-1]     return next(self._cb_iter)
+[obstacle_publisher-2]     handler, entity, node = self.wait_for_ready_callbacks(
+[collision_detector-1]            ^^^^^^^^^^^^^^^^^^^
+[collision_detector-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[obstacle_publisher-2]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[obstacle_publisher-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[collision_detector-1]     wait_set.wait(timeout_nsec)
+[collision_detector-1] KeyboardInterrupt
+[obstacle_publisher-2]     return next(self._cb_iter)
+[obstacle_publisher-2]            ^^^^^^^^^^^^^^^^^^^
+[obstacle_publisher-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 789, in _wait_for_ready_callbacks
+[obstacle_publisher-2]     wait_set.wait(timeout_nsec)
+[obstacle_publisher-2] KeyboardInterrupt
+[ERROR] [collision_detector-1]: process has died [pid 6386, exit code -2, cmd '~/ws/install/opponent_publisher/lib/opponent_publisher/collision_detector --ros-args -r __node:=collision_detector'].
+[ERROR] [obstacle_publisher-2]: process has died [pid 6387, exit code -2, cmd '~/ws/install/opponent_publisher/lib/opponent_publisher/obstacle_publisher --ros-args -r __node:=obstacle_publisher --params-file /tmp/launch_params_k61m4htq --params-file /tmp/launch_params_dwcfj3f6 --params-file /tmp/launch_params_whjexz18 --params-file /tmp/launch_params_yqe8wq00 --params-file /tmp/launch_params_oi2loq_q'].

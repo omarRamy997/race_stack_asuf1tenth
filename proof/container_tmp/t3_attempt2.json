@@ -1,0 +1,242 @@
+{
+ "attempt": 2,
+ "reason": "SAFETY STOP: frenet odom stale > 0.5 s; braked, attempt aborted",
+ "passed": false,
+ "ot_sector6": {
+  "ot_flag": true,
+  "start": 150,
+  "end": 217
+ },
+ "param_sets": {
+  "spline_planner.evasion_dist=0.25": true,
+  "controller.blind_trailing_speed=0.8": true
+ },
+ "lap_length_m": 28.265187342205408,
+ "t_obstacle": null,
+ "t_pass": null,
+ "state_sequence": [
+  [
+   6.67,
+   "StateType.TRAILING",
+   10.76
+  ]
+ ],
+ "blackouts": [
+  {
+   "signal": "/autodrive/roboracer_1/lidar",
+   "t_detect": 20.918,
+   "t_last_msg": 17.471,
+   "ages_at_detect": {
+    "/autodrive/roboracer_1/lidar": 3.447,
+    "/scan": 3.446,
+    "/odom": 3.447,
+    "/early_fusion/odom": 3.427,
+    "/car_state/odom": 3.397,
+    "/car_state/frenet/odom": 3.409,
+    "tf:map->base_link": 3.401
+   },
+   "stopped_first": "/autodrive/roboracer_1/lidar",
+   "stop_order": [
+    "/autodrive/roboracer_1/lidar",
+    "/odom",
+    "/scan",
+    "/early_fusion/odom",
+    "/car_state/frenet/odom",
+    "tf:map->base_link",
+    "/car_state/odom"
+   ],
+   "dur_s": 3.466,
+   "t_resume": 20.937
+  },
+  {
+   "signal": "/scan",
+   "t_detect": 20.918,
+   "t_last_msg": 17.471,
+   "ages_at_detect": {
+    "/autodrive/roboracer_1/lidar": 3.447,
+    "/scan": 3.446,
+    "/odom": 3.447,
+    "/early_fusion/odom": 3.427,
+    "/car_state/odom": 3.397,
+    "/car_state/frenet/odom": 3.409,
+    "tf:map->base_link": 3.401
+   },
+   "stopped_first": "/autodrive/roboracer_1/lidar",
+   "stop_order": [
+    "/autodrive/roboracer_1/lidar",
+    "/odom",
+    "/scan",
+    "/early_fusion/odom",
+    "/car_state/frenet/odom",
+    "tf:map->base_link",
+    "/car_state/odom"
+   ],
+   "dur_s": 3.465,
+   "t_resume": 20.937
+  },
+  {
+   "signal": "/odom",
+   "t_detect": 20.918,
+   "t_last_msg": 17.471,
+   "ages_at_detect": {
+    "/autodrive/roboracer_1/lidar": 3.447,
+    "/scan": 3.446,
+    "/odom": 3.447,
+    "/early_fusion/odom": 3.427,
+    "/car_state/odom": 3.397,
+    "/car_state/frenet/odom": 3.409,
+    "tf:map->base_link": 3.401
+   },
+   "stopped_first": "/autodrive/roboracer_1/lidar",
+   "stop_order": [
+    "/autodrive/roboracer_1/lidar",
+    "/odom",
+    "/scan",
+    "/early_fusion/odom",
+    "/car_state/frenet/odom",
+    "tf:map->base_link",
+    "/car_state/odom"
+   ],
+   "dur_s": 3.466,
+   "t_resume": 20.937
+  },
+  {
+   "signal": "/early_fusion/odom",
+   "t_detect": 20.918,
+   "t_last_msg": 17.491,
+   "ages_at_detect": {
+    "/autodrive/roboracer_1/lidar": 3.447,
+    "/scan": 3.446,
+    "/odom": 3.447,
+    "/early_fusion/odom": 3.427,
+    "/car_state/odom": 3.397,
+    "/car_state/frenet/odom": 3.409,
+    "tf:map->base_link": 3.401
+   },
+   "stopped_first": "/autodrive/roboracer_1/lidar",
+   "stop_order": [
+    "/autodrive/roboracer_1/lidar",
+    "/odom",
+    "/scan",
+    "/early_fusion/odom",
+    "/car_state/frenet/odom",
+    "tf:map->base_link",
+    "/car_state/odom"
+   ],
+   "dur_s": 3.446,
+   "t_resume": 20.937
+  },
+  {
+   "signal": "/car_state/odom",
+   "t_detect": 20.918,
+   "t_last_msg": 17.52,
+   "ages_at_detect": {
+    "/autodrive/roboracer_1/lidar": 3.447,
+    "/scan": 3.446,
+    "/odom": 3.447,
+    "/early_fusion/odom": 3.427,
+    "/car_state/odom": 3.397,
+    "/car_state/frenet/odom": 3.409,
+    "tf:map->base_link": 3.401
+   },
+   "stopped_first": "/autodrive/roboracer_1/lidar",
+   "stop_order": [
+    "/autodrive/roboracer_1/lidar",
+    "/odom",
+    "/scan",
+    "/early_fusion/odom",
+    "/car_state/frenet/odom",
+    "tf:map->base_link",
+    "/car_state/odom"
+   ],
+   "dur_s": 3.416,
+   "t_resume": 20.937
+  },
+  {
+   "signal": "/car_state/frenet/odom",
+   "t_detect": 20.918,
+   "t_last_msg": 17.509,
+   "ages_at_detect": {
+    "/autodrive/roboracer_1/lidar": 3.447,
+    "/scan": 3.446,
+    "/odom": 3.447,
+    "/early_fusion/odom": 3.427,
+    "/car_state/odom": 3.397,
+    "/car_state/frenet/odom": 3.409,
+    "tf:map->base_link": 3.401
+   },
+   "stopped_first": "/autodrive/roboracer_1/lidar",
+   "stop_order": [
+    "/autodrive/roboracer_1/lidar",
+    "/odom",
+    "/scan",
+    "/early_fusion/odom",
+    "/car_state/frenet/odom",
+    "tf:map->base_link",
+    "/car_state/odom"
+   ],
+   "dur_s": 3.428,
+   "t_resume": 20.937
+  },
+  {
+   "signal": "tf:map->base_link",
+   "t_detect": 20.918,
+   "t_last_msg": 17.517,
+   "ages_at_detect": {
+    "/autodrive/roboracer_1/lidar": 3.447,
+    "/scan": 3.446,
+    "/odom": 3.447,
+    "/early_fusion/odom": 3.427,
+    "/car_state/odom": 3.397,
+    "/car_state/frenet/odom": 3.409,
+    "tf:map->base_link": 3.401
+   },
+   "stopped_first": "/autodrive/roboracer_1/lidar",
+   "stop_order": [
+    "/autodrive/roboracer_1/lidar",
+    "/odom",
+    "/scan",
+    "/early_fusion/odom",
+    "/car_state/frenet/odom",
+    "tf:map->base_link",
+    "/car_state/odom"
+   ],
+   "dur_s": 3.42,
+   "t_resume": 20.937
+  }
+ ],
+ "safety_stop": true,
+ "zero_cmds_published": 152,
+ "msg_counts": {
+  "/autodrive/roboracer_1/lidar": 360,
+  "/scan": 315,
+  "/odom": 316,
+  "/early_fusion/odom": 276,
+  "/car_state/odom": 1411,
+  "/car_state/frenet/odom": 1411,
+  "tf:map->base_link": 920
+ },
+ "max_abs_d": null,
+ "final_d": 3.2532,
+ "final_s": 10.6437,
+ "clearance": null,
+ "clearance_samples": 0,
+ "log_counts": {
+  "O_FREE_False": 0,
+  "TRACKBOUNDS": 0,
+  "watchdog": 1,
+  "rosout_collision": 0,
+  "opponent_collision_true": 0
+ },
+ "watchdog_lines": [
+  [
+   20.919,
+   "autodrive_adapter",
+   30,
+   "Watchdog timeout: Lost connection to drive commands. Halting vehicle!"
+  ]
+ ],
+ "obstacle_inventory_by_s": {},
+ "tf_age_max": 3.398,
+ "n_car_samples": 1411
+}

@@ -1,0 +1,69 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-08-15-30-32-909874-HOST-11450
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller-1]: process started with pid [11459]
+[INFO] [state_machine-2]: process started with pid [11460]
+[INFO] [spline_planner-3]: process started with pid [11461]
+[INFO] [detect-4]: process started with pid [11462]
+[INFO] [tracking-5]: process started with pid [11463]
+[state_machine-2] [INFO] [1796743834.695325904] [state_machine]: Waiting for global waypoints message
+[state_machine-2] [INFO] [1796743835.047558185] [state_machine]: Waiting for scaled global waypoints message
+[spline_planner-3] [INFO] [1796743835.092466693] [spline_planner]: Carstate Node waiting for Odometry messages...
+[spline_planner-3] [INFO] [1796743835.099390068] [spline_planner]: Received Global Waypoints message.
+[detect-4] [INFO] [1796743835.197189742] [detect]: Measuring: False
+[detect-4] [INFO] [1796743835.198005730] [detect]: From Bag: False
+[spline_planner-3] [INFO] [1796743835.267101786] [spline_planner]: Received Scaled Global Waypoints message.
+[state_machine-2] [INFO] [1796743835.274647116] [state_machine]: Waiting for car state frenet message
+[spline_planner-3] [INFO] [1796743835.956998426] [spline_planner]: Received State message.
+[spline_planner-3] [INFO] [1796743835.957990327] [spline_planner]: All required messages received. Continuing...
+[state_machine-2] [INFO] [1796743835.962758208] [state_machine]: Waiting for car state pose message
+[controller-1] [INFO] [1796743836.101934279] [controller]: service not available, waiting again...
+[state_machine-2] [INFO] [1796743836.115406295] [state_machine]: Got 1 sectors
+[state_machine-2] [INFO] [1796743836.116437791] [state_machine]: Getting OT params: ['Overtaking_sector0.start', 'Overtaking_sector0.end', 'Overtaking_sector0.ot_flag']
+[state_machine-2] [INFO] [1796743836.119657055] [state_machine]: OT sectors obtained: [{'start': 0, 'end': 283, 'ot_flag': False}]
+[controller-1] [INFO] [1796743837.104378269] [controller]: service not available, waiting again...
+[controller-1] [INFO] [1796743837.917897583] [controller]: Using NUC2_hangar_pacejka
+[controller-1] [INFO] [1796743838.020631010] [controller]: Initializing MAP  controller
+[controller-1] [INFO] [1796743838.107746742] [controller]: Controller Manager waiting for messages...
+[controller-1] [INFO] [1796743838.112031247] [controller]: Received waypoint array
+[controller-1] [INFO] [1796743838.114707922] [controller]: Received car state messages
+[controller-1] [INFO] [1796743838.517488749] [controller]: Received track length
+[controller-1] [INFO] [1796743838.518626450] [controller]: All required messages received. Continuing...
+[controller-1] [INFO] [1796743838.614016832] [controller]: Controller ready
+[controller-1] [INFO] [1796743838.617756546] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.621254886] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.625629782] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.629503764] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.632419061] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.636926863] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.643088928] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.647112498] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.651745414] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.655443691] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.657703456] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.661062332] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.663463941] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.666866325] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.668721878] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.670595420] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.673801721] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.676085559] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.678701484] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.681092932] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.683788605] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.687195319] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.691167813] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.693393157] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.695857207] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.699920628] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.701815771] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.704309791] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.707107775] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.710098958] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.712948894] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.716954410] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.719131235] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.721519539] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.724472626] [controller]: Updated parameters
+[controller-1] [INFO] [1796743838.727545909] [controller]: Updated parameters
+[detect-4] [INFO] [1796743839.254552134] [detect]: [Opponent Detection]: initialized FrenetConverter object
+[detect-4] [INFO] [1796743839.677764594] [detect]: [Opponent Detection]: received global path

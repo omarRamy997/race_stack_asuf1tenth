@@ -1,0 +1,63 @@
+{
+ "reason": "ABORT: |d| = 1.069 m > 1.0 m at s=8.52",
+ "lap_length_m": 28.265187342205408,
+ "ot_sector6": {
+  "ot_flag": true,
+  "start": 150,
+  "end": 217
+ },
+ "param_sets": {
+  "spline_planner.evasion_dist=0.25": [
+   true,
+   ""
+  ],
+  "controller.blind_trailing_speed=0.8": [
+   true,
+   ""
+  ]
+ },
+ "t_obstacle": 10.943883419036865,
+ "t_pass_21_6": null,
+ "state_sequence": [
+  [
+   6.67,
+   "StateType.GB_TRACK",
+   15.185
+  ]
+ ],
+ "max_abs_d": {
+  "d": -1.0693,
+  "t": 24.177,
+  "s": 8.5209
+ },
+ "close_pass": null,
+ "close_pass_samples": 0,
+ "counts": {
+  "O_FREE_False": 0,
+  "TRACKBOUNDS": 0,
+  "watchdog": 1,
+  "rosout_collision": 0,
+  "opponent_collision_true": 0
+ },
+ "watchdog_lines": [
+  [
+   24.149,
+   "autodrive_adapter",
+   30,
+   "Watchdog timeout: Lost connection to drive commands. Halting vehicle!"
+  ]
+ ],
+ "collision_lines": [],
+ "o_free_first": [],
+ "trackbounds_first": [],
+ "stalls_over_0_5s": [],
+ "odom_gaps_over_0_5s": [
+  {
+   "from": 21.014,
+   "to": 24.148,
+   "gap_s": 3.134
+  }
+ ],
+ "n_car_samples": 811,
+ "n_obs_samples": 740
+}

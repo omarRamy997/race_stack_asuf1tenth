@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+object address  : 0x7d169a40fb20
+object refcount : 3
+object type     : 0xa36620
+object type name: KeyboardInterrupt
+object repr     : KeyboardInterrupt()
+lost sys.stderr
